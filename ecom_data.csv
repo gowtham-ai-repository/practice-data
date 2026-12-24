@@ -1,0 +1,501 @@
+order_id,customer_name,email,phone,order_date,ship_date,city,state,country,product,category,quantity,unit_price,discount_pct,total_amount,payment_method,order_status,rating,coupon_code,sales_channel,is_returned
+ORD1001,  ROHAN IYER ,,,31/13/2025,not available,PUNE ,,India,Mobile Phone,,three,₹8999,10%,N/A,upi, DELIVERED,five,   ,Website,Y
+ORD1002,Meera Das,meera.das1@example.com,9732719211,2025-04-12,15-04-2025,Chennai,Tamil Nadu,India,Laptop,Accessories,5,24999,15,124995,Debit Card,Cancelled,2,WELCOME,Mobile App,Y
+ORD1003,Ananya Singh,ananya.singh2@example.com,9384027113,2025-07-14,21-07-2025,Bengaluru,Karnataka,India,Laptop,Wearables,1,1299,0,1299,Cash,Delivered,5,FESTIVE,Marketplace,N
+ORD1004,Meera Khan,meera.khan3@example.com,9185675980,2025-04-09,16-04-2025,Chennai,Tamil Nadu,India,Monitor,Electronics,1,499,15,499,Debit Card,Returned,3,WELCOME,Mobile App,N
+ORD1005,Diya Singh,diya.singh4@example.com,9781802744,2025-12-10,12-12-2025,Mumbai,Maharashtra,India,Monitor,Accessories,3,8999,15,26997,Cash,Cancelled,5,WELCOME,Marketplace,N
+ORD1006,Aarav Gupta,aarav.gupta5@example.com,9530747414,2025-01-29,01-02-2025,Kolkata,West Bengal,India,Mobile Phone,Accessories,2,1599,10,3198,Credit Card,Returned,4,,Website,N
+ORD1007,Rohan Singh,rohan.singh6@example.com,9560027313,2025-05-07,12-05-2025,Mumbai,Maharashtra,India,Tablet,Computers,5,45999,5,229995,Credit Card,Pending,4,SAVE10,Website,Y
+ORD1008,Kabir Singh,kabir.singh7@example.com,9168212356,2025-11-18,22-11-2025,Mumbai,Maharashtra,India,Tablet,Wearables,2,1599,10,3198,Net Banking,Delivered,1,FESTIVE,Marketplace,N
+ORD1009,Sara Sharma,sara.sharma8@example.com,9875340444,2025-05-31,06-06-2025,Bengaluru,Karnataka,India,Keyboard,Accessories,4,799,0,3196,Debit Card,Pending,5,WELCOME,Website,N
+ORD1010,Arjun Sharma,arjun.sharma9@example.com,9743111853,2025-03-24,27-03-2025,Kolkata,West Bengal,India,Smartwatch,Electronics,5,1599,0,7995,Debit Card,Cancelled,2,SAVE10,Website,Y
+ORD1011,Arjun Reddy,arjun.reddy10@example.com,9237859287,2025-09-06,12-09-2025,Bengaluru,Karnataka,India,Smartwatch,Accessories,1,1599,10,1599,Net Banking,Pending,4,WELCOME,Marketplace,Y
+ORD1012,Ananya Das,ananya.das11@example.com,9655742829,2025-06-09,13-06-2025,Pune,Maharashtra,India,Mobile Phone,Accessories,three,8999,5,35996,UPI,Cancelled,1,WELCOME,Marketplace,Y
+ORD1013,Diya Sharma,diya.sharma12@example.com,9454794895,2025-02-06,07-02-2025,Bengaluru,Karnataka,India,Monitor,Computers,1,799,15,799,Credit Card,Pending,2,,Website,N
+ORD1014,Diya Nair,diya.nair13@example.com,9480424119,2025-07-28,01-08-2025,KOLKATA ,West Bengal,India,Tablet,Wearables,2,499,0,998,UPI,Delivered,4,FESTIVE,Website,Y
+ORD1015,Ishaan Nair,ishaan.nair14@example.com,9297018781,2025-04-08,11-04-2025,Mumbai,Maharashtra,India,Smartwatch,Accessories,5,24999,0,124995,Cash,Pending,1,   ,Marketplace,Y
+ORD1016,Sara Das,sara.das15@example.com,9329509408,2025-05-02,09-05-2025,Bengaluru,Karnataka,India,Tablet,Electronics,2,24999,5,49998,Cash,Delivered,4,FESTIVE,Mobile App,N
+ORD1017,Sara Reddy,sara.reddy16@example.com,9303901283,2025-12-23,26-12-2025,Hyderabad,Telangana,India,Monitor,Electronics,5,8999,0,44995,Debit Card,Delivered,five,,Marketplace,Y
+ORD1018,  ISHAAN PATEL ,ishaan.patel17@example.com,9738914080,2025-09-18,19-09-2025,Bengaluru,Karnataka,India,Monitor,Wearables,1,1599,0,1599,Net Banking,Shipped,5,SAVE10,Marketplace,Y
+ORD1019,Arjun Gupta,arjun.gupta18@example.com,9379995032,2025-12-03,05-12-2025,Hyderabad,Telangana,India,Mouse,Accessories,5,45999,10,229995,Cash, SHIPPED,3,,Mobile App,Y
+ORD1020,Diya Patel,diya.patel19@example.com,9677280546,23-08-2025,25-08-2025,Bengaluru,Karnataka,India,Keyboard,Accessories,5,45999,10,229995,UPI,Shipped,3,FESTIVE,Website,N
+ORD1021,Arjun Sharma,,9817112652,2025-10-06,13-10-2025,Kolkata,West Bengal,India,Keyboard,Electronics,3,45999,5,137997,Debit Card,Delivered,1,WELCOME,Mobile App,N
+ORD1022,Rohan Rao,rohan.rao21@example.com,9624557080,2025-04-18,21-04-2025,Chennai,Tamil Nadu,India,Laptop,Electronics,3,799,15,N/A,Debit Card,Delivered,1,FESTIVE,Website,N
+ORD1023,Kabir Rao,kabir.rao22@example.com,,2025-08-15,16-08-2025,Mumbai,Maharashtra,India,Mobile Phone,Accessories,three,8999,0,44995,Debit Card,Pending,5,WELCOME,Mobile App,Y
+ORD1024,Aarav Gupta,aarav.gupta23 @example.com,9325567963,2025-06-07,13-06-2025,Bengaluru,Karnataka,India,Monitor,Electronics,3,1599,10,4797,Net Banking,Returned,5,WELCOME,Website,Y
+ORD1025,Ishaan Gupta,ishaan.gupta24@example.com,9940081098,2025-04-01,05-04-2025,Kolkata,West Bengal,India,Monitor,Computers,4,499,5,1996,UPI,Returned,1,,Website,Y
+ORD1026,Meera Iyer,meera.iyer25@example.com,9125409494,2025-08-24,30-08-2025,Kolkata,West Bengal,India,Monitor,Wearables,3,1299,10,3897,debit card,Delivered,3,FESTIVE,Marketplace,N
+ORD1027,Diya Khan,diya.khan26@example.com,9291735734,2025-10-02,07-10-2025,PUNE ,Maharashtra,India,Keyboard,,3,499,0,1497,Net Banking,Returned,3,FESTIVE,Mobile App,Y
+ORD1028,Aarav Nair,aarav.nair27@example.com,9101815992,2025-10-23,28-10-2025,Hyderabad,Telangana,India,Monitor,Computers,2,₹1299,15,2598,UPI,Cancelled,5,FESTIVE,Marketplace,Y
+ORD1029,Kabir Gupta,kabir.gupta28@example.com,9532074125,2025-06-03,09-06-2025,Pune,Maharashtra,India,Keyboard,Accessories,5,1299,5,6495,Cash,Returned,2,   ,Mobile App,Y
+ORD1030,Nisha Singh,nisha.singh29@example.com,+9802984810,2025-05-27,30-05-2025,Delhi,Delhi,India,Smartwatch,Wearables,2,24999,15,49998,Credit Card,Pending,4,WELCOME,Marketplace,Y
+ORD1031,Diya Iyer,diya.iyer30@example.com,9822408848,2025-09-21,24-09-2025,Delhi,Delhi,India,Monitor,Accessories,5,1299,5,6495,UPI,Delivered,2,,Marketplace,Y
+ORD1032,Kabir Das,kabir.das31@example.com,9529123992,31/13/2025,03-08-2025,Hyderabad,Telangana,India,Headphones,Electronics,5,799,0,3995,Cash,Shipped,2,,Website,Y
+ORD1033,Sara Rao,sara.rao32@example.com,9700141462,2025-03-04,09-03-2025,Kolkata,West Bengal,India,Mouse,Wearables,4,799,15,3196,Net Banking,Returned,five,,Mobile App,N
+ORD1034,Arjun Das,arjun.das33@example.com,9772966010,2025-05-07,09-05-2025,Kolkata,West Bengal,India,Keyboard,Wearables,three,1599,10%,4797,Debit Card,Shipped,3,FESTIVE,Mobile App,Y
+ORD1035,  ISHAAN IYER ,ishaan.iyer34@example.com,9168965204,2025-03-19,23-03-2025,Mumbai,Maharashtra,India,Tablet,Computers,2,24999,15,49998,Cash,Delivered,2,,Mobile App,Y
+ORD1036,Aarav Gupta,aarav.gupta35@example.com,9420632895,2025-10-22,29-10-2025,Kolkata,West Bengal,India,Tablet,Wearables,4,24999,5,99996,Cash,Shipped,3,,Mobile App,Y
+ORD1037,Ishaan Das,ishaan.das36@example.com,9237039296,2025-06-22,27-06-2025,Hyderabad,Telangana,India,Laptop,Wearables,4,8999,0,35996,UPI, RETURNED,2,,Website,Y
+ORD1038,Sara Gupta,sara.gupta37@example.com,9462388455,2025-07-14,not available,Delhi,Delhi,India,Tablet,Computers,3,799,15,2397,Debit Card,Delivered,4,SAVE10,Marketplace,Y
+ORD1039,Aarav Sharma,aarav.sharma38@example.com,9365518424,25-04-2025,27-04-2025,Delhi,Delhi,India,Laptop,Accessories,1,1599,5,1599,Credit Card,Returned,1,WELCOME,Mobile App,N
+ORD1040,Nisha Patel,nisha.patel39@example.com,9935147672,2025-07-08,15-07-2025,KOLKATA ,West Bengal,India,Headphones,Computers,2,45999,0,91998,Net Banking,Delivered,3,,Mobile App,Y
+ORD1041,Rohan Singh,,9964929067,2025-10-31,01-11-2025,Bengaluru,Karnataka,India,Laptop,Computers,2,499,15,998,Debit Card,Delivered,5,FESTIVE,Website,N
+ORD1042,Ananya Das,ananya.das41@example.com,9859466878,2025-09-08,10-09-2025,Kolkata,,India,Tablet,Accessories,1,24999,10,24999,Net Banking,Pending,4,,Mobile App,N
+ORD1043,Sara Iyer,sara.iyer42@example.com,9905817775,2025-05-06,10-05-2025,Delhi,Delhi,India,Tablet,Computers,1,1299,0,N/A,Cash,Cancelled,2,   ,Website,N
+ORD1044,Nisha Khan,nisha.khan43@example.com,9696776072,2025-05-13,14-05-2025,Kolkata,West Bengal,India,Monitor,Electronics,3,1299,5,3897,Cash,Returned,5,WELCOME,Marketplace,N
+ORD1045,Aarav Patel,aarav.patel44@example.com,,2025-12-31,02-01-2026,Pune,Maharashtra,India,Tablet,Accessories,three,24999,10,99996,Net Banking,Cancelled,4,FESTIVE,Mobile App,N
+ORD1046,Rohan Khan,rohan.khan45@example.com,9347538338,2025-12-26,27-12-2025,Delhi,Delhi,India,Monitor,Computers,4,1299,0,5196,Net Banking,Shipped,2,WELCOME,Marketplace,N
+ORD1047,Rohan Patel,rohan.patel46 @example.com,9994027897,2025-10-29,31-10-2025,Delhi,Delhi,India,Keyboard,Accessories,5,45999,10,229995,Credit Card,Cancelled,1,WELCOME,Mobile App,Y
+ORD1048,Ishaan Das,ishaan.das47@example.com,9210152642,2025-10-11,18-10-2025,Bengaluru,Karnataka,India,Laptop,Computers,3,8999,15,26997,Cash,Returned,3,WELCOME,Website,N
+ORD1049,Diya Nair,diya.nair48@example.com,9628008852,2025-09-02,03-09-2025,Kolkata,West Bengal,India,Laptop,Accessories,1,1599,5,1599,Net Banking,Cancelled,five,WELCOME,Website,N
+ORD1050,Arjun Nair,arjun.nair49@example.com,9583736219,2025-11-02,06-11-2025,Chennai,Tamil Nadu,India,Keyboard,Wearables,5,799,10,3995,Net Banking,Pending,1,SAVE10,Website,Y
+ORD1051,Meera Reddy,meera.reddy50@example.com,9692697161,2025-12-05,06-12-2025,Delhi,Delhi,India,Headphones,Electronics,1,799,15,799,cash,Pending,4,FESTIVE,Website,Y
+ORD1052,  SARA PATEL ,sara.patel51@example.com,9838073939,2025-12-28,30-12-2025,Delhi,Delhi,India,Keyboard,Accessories,3,8999,15,26997,UPI,Pending,2,WELCOME,Mobile App,Y
+ORD1053,Rohan Singh,rohan.singh52@example.com,9904187231,2025-01-31,07-02-2025,BENGALURU ,Karnataka,India,Keyboard,,2,1599,0,3198,Cash,Cancelled,4,FESTIVE,Marketplace,N
+ORD1054,Kabir Gupta,kabir.gupta53@example.com,9748232591,2025-02-11,14-02-2025,Hyderabad,Telangana,India,Laptop,Electronics,5,499,5,2495,Net Banking,Pending,1,FESTIVE,Marketplace,Y
+ORD1055,Sara Khan,sara.khan54@example.com,9294872482,2025-03-31,05-04-2025,Kolkata,West Bengal,India,Tablet,Wearables,4,₹45999,0,183996,Cash, CANCELLED,4,FESTIVE,Mobile App,Y
+ORD1056,Sara Khan,sara.khan55@example.com,9811443654,2025-03-24,28-03-2025,Kolkata,West Bengal,India,Laptop,Wearables,three,24999,0,74997,Debit Card,Cancelled,3,SAVE10,Mobile App,Y
+ORD1057,Aarav Iyer,aarav.iyer56@example.com,9656670062,2025-10-05,08-10-2025,Pune,Maharashtra,India,Smartwatch,Wearables,4,24999,0,99996,Credit Card,Cancelled,5,   ,Mobile App,N
+ORD1058,Nisha Iyer,nisha.iyer57@example.com,9862123506,06-09-2025,08-09-2025,Pune,Maharashtra,India,Keyboard,Electronics,1,499,15,499,UPI,Shipped,1,,Website,Y
+ORD1059,Rohan Nair,rohan.nair58@example.com,+9996278008,2025-05-30,03-06-2025,Hyderabad,Telangana,India,Smartwatch,Accessories,5,8999,15,44995,Net Banking,Shipped,4,WELCOME,Marketplace,Y
+ORD1060,Kabir Gupta,kabir.gupta59@example.com,9945805127,2025-02-05,10-02-2025,Kolkata,West Bengal,India,Keyboard,Electronics,3,1599,10,4797,Debit Card,Pending,5,,Website,N
+ORD1061,Arjun Rao,,9505026213,2025-09-05,09-09-2025,Chennai,Tamil Nadu,India,Mouse,Accessories,3,1299,5,3897,Net Banking,Returned,2,,Website,N
+ORD1062,Ishaan Das,ishaan.das61@example.com,9139749508,2025-08-31,02-09-2025,Pune,Maharashtra,India,Mouse,Electronics,4,24999,15,99996,UPI,Pending,4,SAVE10,Marketplace,Y
+ORD1063,Sara Khan,sara.khan62@example.com,9463527356,31/13/2025,07-12-2025,Hyderabad,Telangana,India,Tablet,Electronics,2,499,10,998,Net Banking,Returned,3,,Marketplace,Y
+ORD1064,Rohan Iyer,rohan.iyer63@example.com,9901834280,2025-02-05,06-02-2025,Chennai,Tamil Nadu,India,Tablet,Electronics,2,8999,0,N/A,Cash,Shipped,3,SAVE10,Website,N
+ORD1065,Ananya Nair,ananya.nair64@example.com,9256304376,2025-01-29,31-01-2025,Kolkata,West Bengal,India,Tablet,Accessories,3,1299,5,3897,Credit Card,Delivered,five,,Marketplace,Y
+ORD1066,Sara Khan,sara.khan65@example.com,9593460064,2025-10-26,29-10-2025,HYDERABAD ,Telangana,India,Laptop,Wearables,2,799,10,1598,Net Banking,Shipped,1,,Mobile App,N
+ORD1067,Rohan Iyer,rohan.iyer66@example.com,,2025-08-06,13-08-2025,Pune,Maharashtra,India,Smartwatch,Electronics,three,24999,10%,74997,Cash,Pending,3,FESTIVE,Marketplace,N
+ORD1068,Aarav Singh,aarav.singh67@example.com,9836371599,2025-12-04,11-12-2025,Bengaluru,Karnataka,India,Laptop,Wearables,4,1299,10,5196,Credit Card,Pending,3,WELCOME,Marketplace,Y
+ORD1069,  DIYA SHARMA ,diya.sharma68@example.com,9431714152,2025-05-09,16-05-2025,Chennai,Tamil Nadu,India,Smartwatch,Electronics,2,8999,10,17998,Credit Card,Delivered,3,FESTIVE,Marketplace,N
+ORD1070,Arjun Gupta,arjun.gupta69 @example.com,9669998399,2025-04-13,18-04-2025,Mumbai,Maharashtra,India,Keyboard,Accessories,2,1599,10,3198,Cash,Cancelled,3,SAVE10,Mobile App,Y
+ORD1071,Arjun Gupta,arjun.gupta70@example.com,9196961971,2025-04-26,03-05-2025,Mumbai,Maharashtra,India,Tablet,Electronics,4,1599,10,6396,Net Banking,Delivered,4,   ,Marketplace,N
+ORD1072,Meera Das,meera.das71@example.com,9126870011,2025-07-15,20-07-2025,Chennai,Tamil Nadu,India,Mouse,Accessories,3,499,0,1497,Cash,Cancelled,4,SAVE10,Website,Y
+ORD1073,Diya Iyer,diya.iyer72@example.com,9677186272,2025-06-05,07-06-2025,Bengaluru,Karnataka,India,Tablet,Wearables,4,499,10,1996,Net Banking, RETURNED,5,WELCOME,Mobile App,Y
+ORD1074,Rohan Sharma,rohan.sharma73@example.com,9841183219,2025-09-08,11-09-2025,Kolkata,West Bengal,India,Monitor,Wearables,5,24999,15,124995,Credit Card,Cancelled,1,FESTIVE,Marketplace,N
+ORD1075,Diya Das,diya.das74@example.com,9198433586,2025-07-23,not available,Bengaluru,Karnataka,India,Monitor,Electronics,3,799,0,2397,Debit Card,Shipped,2,WELCOME,Website,Y
+ORD1076,Ishaan Singh,ishaan.singh75@example.com,9103044648,2025-04-21,24-04-2025,Chennai,Tamil Nadu,India,Headphones,Accessories,2,1299,10,2598,credit card,Delivered,1,WELCOME,Website,N
+ORD1077,Aarav Reddy,aarav.reddy76@example.com,9384936197,02-05-2025,03-05-2025,Kolkata,West Bengal,India,Headphones,Wearables,5,1299,0,6495,UPI,Returned,4,FESTIVE,Marketplace,Y
+ORD1078,Aarav Rao,aarav.rao77@example.com,9423873102,2025-09-15,19-09-2025,Hyderabad,Telangana,India,Laptop,Electronics,three,45999,15,91998,Cash,Returned,1,,Marketplace,N
+ORD1079,Ishaan Patel,ishaan.patel78@example.com,9235497187,2025-02-11,14-02-2025,BENGALURU ,Karnataka,India,Mouse,,3,45999,10,137997,Cash,Pending,5,,Website,Y
+ORD1080,Meera Nair,meera.nair79@example.com,9584853393,2025-12-02,04-12-2025,Kolkata,West Bengal,India,Tablet,Computers,5,8999,15,44995,Cash,Returned,1,FESTIVE,Mobile App,N
+ORD1081,Sara Patel,,9197951867,2025-05-11,18-05-2025,Pune,Maharashtra,India,Mobile Phone,Electronics,3,799,15,2397,UPI,Cancelled,five,SAVE10,Marketplace,N
+ORD1082,Kabir Sharma,kabir.sharma81@example.com,9408839723,2025-03-04,09-03-2025,Pune,Maharashtra,India,Keyboard,Computers,4,₹1299,0,5196,Net Banking,Pending,2,WELCOME,Marketplace,N
+ORD1083,Arjun Gupta,arjun.gupta82@example.com,9223357166,2025-02-25,04-03-2025,Mumbai,,India,Keyboard,Accessories,3,1599,15,4797,Net Banking,Pending,5,SAVE10,Marketplace,N
+ORD1084,Rohan Gupta,rohan.gupta83@example.com,9476908532,2025-04-03,04-04-2025,Bengaluru,Karnataka,India,Headphones,Accessories,3,8999,15,26997,UPI,Shipped,1,SAVE10,Marketplace,Y
+ORD1085,Ishaan Gupta,ishaan.gupta84@example.com,9434618074,2025-08-03,09-08-2025,Hyderabad,Telangana,India,Mouse,Electronics,4,1299,0,N/A,Credit Card,Shipped,5,   ,Marketplace,Y
+ORD1086,  NISHA DAS ,nisha.das85@example.com,9544726404,2025-08-15,18-08-2025,Delhi,Delhi,India,Monitor,Electronics,4,24999,10,99996,Cash,Delivered,3,,Marketplace,N
+ORD1087,Aarav Sharma,aarav.sharma86@example.com,9319497661,2025-04-23,26-04-2025,Bengaluru,Karnataka,India,Monitor,Accessories,4,45999,10,183996,Debit Card,Cancelled,1,SAVE10,Mobile App,N
+ORD1088,Meera Rao,meera.rao87@example.com,+9699924859,2025-03-08,15-03-2025,Mumbai,Maharashtra,India,Mouse,Electronics,4,45999,15,183996,UPI,Returned,1,,Website,N
+ORD1089,Kabir Khan,kabir.khan88@example.com,,2025-08-08,12-08-2025,Chennai,Tamil Nadu,India,Laptop,Computers,three,24999,5,124995,Net Banking,Returned,3,SAVE10,Mobile App,Y
+ORD1090,Arjun Patel,arjun.patel89@example.com,9524951250,2025-08-12,19-08-2025,Mumbai,Maharashtra,India,Keyboard,Computers,5,24999,5,124995,Debit Card,Shipped,1,SAVE10,Marketplace,Y
+ORD1091,Ishaan Iyer,ishaan.iyer90@example.com,9210385522,2025-06-28,30-06-2025,Kolkata,West Bengal,India,Keyboard,Accessories,3,8999,5,26997,Net Banking, SHIPPED,1,WELCOME,Marketplace,N
+ORD1092,Nisha Singh,nisha.singh91@example.com,9447042200,2025-10-16,23-10-2025,HYDERABAD ,Telangana,India,Mouse,Accessories,5,24999,15,124995,UPI,Returned,4,FESTIVE,Mobile App,Y
+ORD1093,Sara Das,sara.das92 @example.com,9140380477,2025-09-17,18-09-2025,Delhi,Delhi,India,Mouse,Computers,1,1299,0,1299,UPI,Pending,5,,Mobile App,Y
+ORD1094,Nisha Das,nisha.das93@example.com,9638339044,31/13/2025,22-10-2025,Hyderabad,Telangana,India,Laptop,Wearables,2,1299,0,2598,Debit Card,Delivered,5,WELCOME,Website,Y
+ORD1095,Arjun Singh,arjun.singh94@example.com,9270452446,2025-08-13,16-08-2025,Pune,Maharashtra,India,Mouse,Computers,4,45999,15,183996,Cash,Cancelled,5,SAVE10,Marketplace,N
+ORD1096,Kabir Khan,kabir.khan95@example.com,9370578414,18-06-2025,24-06-2025,Bengaluru,Karnataka,India,Headphones,Computers,1,45999,0,45999,Net Banking,Shipped,3,FESTIVE,Marketplace,N
+ORD1097,Arjun Nair,arjun.nair96@example.com,9790945624,2025-11-01,08-11-2025,Mumbai,Maharashtra,India,Mouse,Accessories,1,1299,0,1299,Cash,Pending,five,SAVE10,Mobile App,N
+ORD1098,Sara Iyer,sara.iyer97@example.com,9343248743,2025-04-20,22-04-2025,Mumbai,Maharashtra,India,Headphones,Electronics,3,1599,10,4797,UPI,Pending,5,SAVE10,Marketplace,N
+ORD1099,Kabir Reddy,kabir.reddy98@example.com,9274211616,2025-11-13,15-11-2025,Kolkata,West Bengal,India,Headphones,Wearables,2,45999,0,91998,Cash,Cancelled,2,   ,Marketplace,N
+ORD1100,Meera Khan,meera.khan99@example.com,9968253265,2025-08-18,25-08-2025,Kolkata,West Bengal,India,Smartwatch,Accessories,three,45999,10%,91998,Net Banking,Returned,4,FESTIVE,Mobile App,N
+ORD1100,Meera Khan,meera.khan99@example.com,9968253265,2025-08-18,25-08-2025,Kolkata,West Bengal,India,Smartwatch,Accessories,three,45999,10%,91998,Net Banking,Returned,4,FESTIVE,Mobile App,N
+ORD1102,Sara Gupta,sara.gupta101@example.com,9128636900,2025-08-12,16-08-2025,Kolkata,West Bengal,India,Laptop,Wearables,1,799,10,799,Credit Card,Returned,1,FESTIVE,Website,Y
+ORD1103,  ISHAAN REDDY ,ishaan.reddy102@example.com,9141127742,2025-02-20,23-02-2025,Delhi,Delhi,India,Smartwatch,Accessories,3,1599,15,4797,Cash,Pending,1,SAVE10,Website,N
+ORD1104,Nisha Rao,nisha.rao103@example.com,9554466340,2025-03-18,19-03-2025,Mumbai,Maharashtra,India,Keyboard,Accessories,5,8999,10,44995,UPI,Delivered,2,,Marketplace,N
+ORD1105,Arjun Sharma,arjun.sharma104@example.com,9778556450,2025-02-26,03-03-2025,BENGALURU ,Karnataka,India,Monitor,,4,45999,10,183996,Cash,Delivered,5,FESTIVE,Website,N
+ORD1106,Ananya Patel,ananya.patel105@example.com,9664852025,2025-12-07,12-12-2025,Mumbai,Maharashtra,India,Laptop,Wearables,1,45999,15,N/A,UPI,Returned,3,FESTIVE,Marketplace,Y
+ORD1107,Diya Singh,diya.singh106@example.com,9889401015,2025-02-04,11-02-2025,Delhi,Delhi,India,Mouse,Accessories,3,799,0,2397,Debit Card,Pending,3,WELCOME,Marketplace,N
+ORD1108,Ishaan Patel,ishaan.patel107@example.com,9868847524,2025-09-03,10-09-2025,Pune,Maharashtra,India,Smartwatch,Electronics,2,1599,10,3198,Credit Card,Delivered,2,SAVE10,Mobile App,N
+ORD1109,Rohan Sharma,rohan.sharma108@example.com,9908839964,2025-07-23,29-07-2025,Chennai,Tamil Nadu,India,Monitor,Computers,5,₹24999,10,124995,UPI, CANCELLED,3,SAVE10,Mobile App,N
+ORD1110,Ishaan Das,ishaan.das109@example.com,9843102880,2025-08-14,18-08-2025,Hyderabad,Telangana,India,Mouse,Computers,4,1299,0,5196,Cash,Delivered,4,WELCOME,Marketplace,N
+ORD1111,Rohan Khan,rohan.khan110@example.com,,2025-02-22,27-02-2025,Delhi,Delhi,India,Tablet,Accessories,three,1299,15,1299,Debit Card,Returned,1,FESTIVE,Marketplace,N
+ORD1112,Kabir Gupta,kabir.gupta111@example.com,9650921917,2025-11-24,not available,Delhi,Delhi,India,Headphones,Electronics,1,499,5,499,Net Banking,Returned,1,WELCOME,Website,Y
+ORD1113,Kabir Singh,kabir.singh112@example.com,9134773472,2025-11-27,02-12-2025,Kolkata,West Bengal,India,Headphones,Wearables,3,1299,10,3897,Debit Card,Returned,five,   ,Marketplace,N
+ORD1114,Diya Sharma,diya.sharma113@example.com,9889924866,2025-06-10,12-06-2025,Hyderabad,Telangana,India,Smartwatch,Wearables,3,799,0,2397,Debit Card,Cancelled,4,WELCOME,Marketplace,N
+ORD1115,Ishaan Patel,ishaan.patel114@example.com,9585377142,09-09-2025,11-09-2025,Pune,Maharashtra,India,Smartwatch,Electronics,2,499,10,998,Debit Card,Delivered,5,FESTIVE,Mobile App,Y
+ORD1116,Ananya Rao,ananya.rao115 @example.com,9340777602,2025-12-30,31-12-2025,Pune,Maharashtra,India,Monitor,Accessories,2,1599,5,3198,Cash,Delivered,3,FESTIVE,Mobile App,Y
+ORD1117,Kabir Das,kabir.das116@example.com,+9664461415,2025-02-14,18-02-2025,Chennai,Tamil Nadu,India,Tablet,Electronics,1,1299,5,1299,Debit Card,Delivered,4,,Marketplace,N
+ORD1118,Ishaan Nair,ishaan.nair117@example.com,9639945876,2025-10-10,17-10-2025,MUMBAI ,Maharashtra,India,Laptop,Electronics,5,799,5,3995,Debit Card,Shipped,2,FESTIVE,Marketplace,Y
+ORD1119,Diya Khan,diya.khan118@example.com,9310777576,2025-09-23,29-09-2025,Delhi,Delhi,India,Keyboard,Accessories,3,1599,10,4797,Net Banking,Pending,1,WELCOME,Marketplace,Y
+ORD1120,  NISHA GUPTA ,nisha.gupta119@example.com,9705180256,2025-12-04,05-12-2025,Mumbai,Maharashtra,India,Laptop,Electronics,5,8999,0,44995,Net Banking,Cancelled,2,,Marketplace,Y
+ORD1121,Rohan Das,,9362935648,2025-11-18,25-11-2025,Hyderabad,Telangana,India,Tablet,Computers,5,1299,15,6495,UPI,Delivered,2,,Mobile App,N
+ORD1122,Ishaan Gupta,ishaan.gupta121@example.com,9871336275,2025-04-15,18-04-2025,Hyderabad,Telangana,India,Mouse,Wearables,three,45999,5,137997,Debit Card,Pending,5,SAVE10,Mobile App,Y
+ORD1123,Meera Reddy,meera.reddy122@example.com,9203950725,2025-03-04,05-03-2025,Hyderabad,Telangana,India,Keyboard,Wearables,3,24999,15,74997,Credit Card,Shipped,3,FESTIVE,Website,Y
+ORD1124,Rohan Das,rohan.das123@example.com,9124885365,2025-09-21,22-09-2025,Hyderabad,,India,Tablet,Wearables,4,24999,5,99996,Credit Card,Pending,3,SAVE10,Website,N
+ORD1125,Arjun Sharma,arjun.sharma124@example.com,9215424112,31/13/2025,06-11-2025,Hyderabad,Telangana,India,Headphones,Computers,4,1299,10,5196,Cash,Cancelled,1,,Website,Y
+ORD1126,Kabir Rao,kabir.rao125@example.com,9583564328,2025-10-11,18-10-2025,Delhi,Delhi,India,Keyboard,Electronics,3,499,5,1497,upi,Returned,3,FESTIVE,Marketplace,N
+ORD1127,Arjun Nair,arjun.nair126@example.com,9636954564,2025-03-15,16-03-2025,Kolkata,West Bengal,India,Laptop,Electronics,2,45999,5,N/A,Debit Card, RETURNED,5,   ,Website,Y
+ORD1128,Kabir Singh,kabir.singh127@example.com,9893838119,2025-11-10,17-11-2025,Delhi,Delhi,India,Keyboard,Computers,3,799,15,2397,Net Banking,Cancelled,4,SAVE10,Mobile App,N
+ORD1129,Rohan Sharma,rohan.sharma128@example.com,9740926818,2025-02-26,02-03-2025,Pune,Maharashtra,India,Keyboard,Accessories,4,45999,0,183996,Net Banking,Returned,five,,Website,Y
+ORD1130,Aarav Das,aarav.das129@example.com,9436824737,2025-10-21,25-10-2025,Bengaluru,Karnataka,India,Headphones,Wearables,1,799,5,799,Cash,Pending,5,,Marketplace,Y
+ORD1131,Arjun Gupta,arjun.gupta130@example.com,9811060614,2025-03-12,16-03-2025,PUNE ,Maharashtra,India,Tablet,,5,799,5,3995,Cash,Pending,3,FESTIVE,Marketplace,N
+ORD1132,Rohan Rao,rohan.rao131@example.com,9420511037,2025-09-05,07-09-2025,Chennai,Tamil Nadu,India,Keyboard,Computers,2,799,5,1598,Cash,Cancelled,4,FESTIVE,Marketplace,N
+ORD1133,Arjun Nair,arjun.nair132@example.com,,2025-03-04,11-03-2025,Delhi,Delhi,India,Mouse,Accessories,three,8999,10%,44995,UPI,Cancelled,1,FESTIVE,Mobile App,N
+ORD1134,Arjun Khan,arjun.khan133@example.com,9703462253,03-09-2025,09-09-2025,Pune,Maharashtra,India,Keyboard,Accessories,2,799,0,1598,Net Banking,Pending,2,WELCOME,Website,Y
+ORD1135,Kabir Gupta,kabir.gupta134@example.com,9870257350,2025-04-30,04-05-2025,Pune,Maharashtra,India,Mobile Phone,Accessories,1,499,0,499,Net Banking,Shipped,4,,Mobile App,Y
+ORD1136,Aarav Patel,aarav.patel135@example.com,9800400428,2025-05-28,02-06-2025,Kolkata,West Bengal,India,Monitor,Electronics,3,₹1299,5,3897,Cash,Shipped,1,,Mobile App,Y
+ORD1137,  ROHAN SINGH ,rohan.singh136@example.com,9747233283,2025-05-29,30-05-2025,Pune,Maharashtra,India,Mouse,Computers,1,499,15,499,Net Banking,Pending,4,WELCOME,Marketplace,N
+ORD1138,Ishaan Das,ishaan.das137@example.com,9796091085,2025-04-09,12-04-2025,Delhi,Delhi,India,Headphones,Electronics,1,1299,10,1299,Debit Card,Pending,2,WELCOME,Marketplace,N
+ORD1139,Diya Nair,diya.nair138 @example.com,9818608005,2025-08-07,08-08-2025,Kolkata,West Bengal,India,Headphones,Accessories,5,1299,15,6495,Debit Card,Shipped,1,FESTIVE,Mobile App,Y
+ORD1140,Nisha Singh,nisha.singh139@example.com,9112279027,2025-05-17,20-05-2025,Hyderabad,Telangana,India,Mouse,Accessories,3,1299,0,3897,UPI,Returned,3,WELCOME,Mobile App,N
+ORD1141,Nisha Iyer,,9335287540,2025-03-02,04-03-2025,Pune,Maharashtra,India,Smartwatch,Accessories,3,1299,15,3897,Net Banking,Cancelled,4,   ,Marketplace,Y
+ORD1142,Diya Rao,diya.rao141@example.com,9579691987,2025-05-07,12-05-2025,Kolkata,West Bengal,India,Mouse,Electronics,5,1599,0,7995,UPI,Pending,5,WELCOME,Marketplace,Y
+ORD1143,Diya Iyer,diya.iyer142@example.com,9869784803,2025-06-17,22-06-2025,Mumbai,Maharashtra,India,Smartwatch,Electronics,5,24999,15,124995,UPI,Returned,2,,Mobile App,Y
+ORD1144,Aarav Nair,aarav.nair143@example.com,9373221357,2025-08-25,01-09-2025,CHENNAI ,Tamil Nadu,India,Laptop,Accessories,three,8999,0,26997,UPI,Returned,3,SAVE10,Marketplace,Y
+ORD1145,Kabir Reddy,kabir.reddy144@example.com,9925677464,2025-08-30,01-09-2025,Bengaluru,Karnataka,India,Tablet,Computers,1,1299,15,1299,Cash, RETURNED,five,SAVE10,Marketplace,Y
+ORD1146,Arjun Nair,arjun.nair145@example.com,+9667840357,2025-06-28,30-06-2025,Pune,Maharashtra,India,Monitor,Electronics,1,799,0,799,Debit Card,Returned,5,,Marketplace,N
+ORD1147,Ananya Reddy,ananya.reddy146@example.com,9395976645,2025-04-28,30-04-2025,Kolkata,West Bengal,India,Mobile Phone,Electronics,2,24999,15,49998,Net Banking,Delivered,2,WELCOME,Website,Y
+ORD1148,Aarav Iyer,aarav.iyer147@example.com,9895149930,2025-01-18,19-01-2025,Chennai,Tamil Nadu,India,Tablet,Wearables,4,45999,5,N/A,Net Banking,Shipped,1,WELCOME,Marketplace,N
+ORD1149,Nisha Gupta,nisha.gupta148@example.com,9354373770,2025-10-22,not available,Mumbai,Maharashtra,India,Headphones,Accessories,3,45999,15,137997,Debit Card,Cancelled,1,WELCOME,Marketplace,N
+ORD1150,Kabir Rao,kabir.rao149@example.com,9442238518,2025-09-11,17-09-2025,Chennai,Tamil Nadu,India,Tablet,Wearables,1,1299,5,1299,Debit Card,Returned,2,,Website,Y
+ORD1151,Sara Sharma,sara.sharma150@example.com,9703857319,2025-12-29,02-01-2026,Delhi,Delhi,India,Tablet,Accessories,2,1599,15,3198,credit card,Cancelled,2,FESTIVE,Marketplace,Y
+ORD1152,Meera Sharma,meera.sharma151@example.com,9388258432,2025-07-09,13-07-2025,Hyderabad,Telangana,India,Laptop,Electronics,1,45999,5,45999,Net Banking,Pending,2,,Website,N
+ORD1153,Diya Das,diya.das152@example.com,9360482447,08-01-2025,14-01-2025,Delhi,Delhi,India,Monitor,Wearables,2,799,5,1598,Net Banking,Cancelled,3,,Mobile App,N
+ORD1154,  SARA DAS ,sara.das153@example.com,9205879779,2025-05-14,21-05-2025,Delhi,Delhi,India,Smartwatch,Computers,3,45999,5,137997,Debit Card,Cancelled,4,SAVE10,Marketplace,Y
+ORD1155,Arjun Singh,arjun.singh154@example.com,,2025-03-16,22-03-2025,Pune,Maharashtra,India,Tablet,Computers,three,1299,5,1299,Credit Card,Cancelled,2,   ,Marketplace,Y
+ORD1156,Sara Das,sara.das155@example.com,9594811370,31/13/2025,11-10-2025,Hyderabad,Telangana,India,Mouse,Accessories,3,1299,5,3897,Net Banking,Returned,2,SAVE10,Marketplace,Y
+ORD1157,Aarav Nair,aarav.nair156@example.com,9247630403,2025-02-08,15-02-2025,KOLKATA ,West Bengal,India,Monitor,,1,1599,5,1599,UPI,Shipped,5,,Mobile App,Y
+ORD1158,Sara Sharma,sara.sharma157@example.com,9107099962,2025-11-23,28-11-2025,Chennai,Tamil Nadu,India,Tablet,Electronics,5,24999,0,124995,Net Banking,Cancelled,5,FESTIVE,Website,N
+ORD1159,Arjun Reddy,arjun.reddy158@example.com,9358738317,2025-04-02,04-04-2025,Kolkata,West Bengal,India,Keyboard,Computers,1,499,10,499,Cash,Delivered,3,,Mobile App,Y
+ORD1160,Diya Sharma,diya.sharma159@example.com,9200395400,2025-04-26,30-04-2025,Pune,Maharashtra,India,Tablet,Wearables,3,8999,15,26997,UPI,Delivered,2,SAVE10,Mobile App,N
+ORD1161,Diya Rao,,9145689604,2025-06-19,21-06-2025,Pune,Maharashtra,India,Monitor,Wearables,5,1599,10,7995,UPI,Delivered,five,SAVE10,Website,N
+ORD1162,Kabir Patel,kabir.patel161 @example.com,9421346113,2025-04-17,19-04-2025,Bengaluru,Karnataka,India,Monitor,Wearables,5,799,10,3995,Cash,Shipped,1,FESTIVE,Website,Y
+ORD1163,Nisha Singh,nisha.singh162@example.com,9739529933,2025-04-29,03-05-2025,Hyderabad,Telangana,India,Mouse,Electronics,1,₹1299,10,1299,Cash, RETURNED,2,FESTIVE,Marketplace,N
+ORD1164,Kabir Patel,kabir.patel163@example.com,9929108437,2025-04-06,11-04-2025,Hyderabad,Telangana,India,Keyboard,Accessories,5,8999,0,44995,UPI,Cancelled,2,,Marketplace,Y
+ORD1165,Diya Patel,diya.patel164@example.com,9105578324,2025-07-19,22-07-2025,Pune,,India,Smartwatch,Computers,3,1299,10,3897,UPI,Shipped,1,WELCOME,Mobile App,N
+ORD1166,Diya Sharma,diya.sharma165@example.com,9196227496,2025-10-12,15-10-2025,Chennai,Tamil Nadu,India,Mobile Phone,Computers,three,24999,10%,124995,UPI,Cancelled,4,,Website,Y
+ORD1167,Kabir Reddy,kabir.reddy166@example.com,9249078381,2025-09-24,27-09-2025,Chennai,Tamil Nadu,India,Keyboard,Computers,2,8999,15,17998,Credit Card,Delivered,2,,Mobile App,N
+ORD1168,Rohan Iyer,rohan.iyer167@example.com,9874059895,2025-09-05,11-09-2025,Delhi,Delhi,India,Smartwatch,Accessories,1,1299,15,1299,UPI,Shipped,3,SAVE10,Mobile App,N
+ORD1169,Ananya Das,ananya.das168@example.com,9459420281,2025-11-14,18-11-2025,Kolkata,West Bengal,India,Headphones,Computers,4,1599,10,N/A,Net Banking,Shipped,4,   ,Website,N
+ORD1170,Meera Gupta,meera.gupta169@example.com,9503786306,2025-05-30,02-06-2025,DELHI ,Delhi,India,Tablet,Computers,4,45999,0,183996,Net Banking,Shipped,5,WELCOME,Marketplace,Y
+ORD1171,  ROHAN PATEL ,rohan.patel170@example.com,9979357576,2025-08-25,01-09-2025,Pune,Maharashtra,India,Tablet,Wearables,2,24999,5,49998,Debit Card,Shipped,3,WELCOME,Marketplace,N
+ORD1172,Nisha Das,nisha.das171@example.com,9725179752,13-07-2025,17-07-2025,Kolkata,West Bengal,India,Tablet,Electronics,1,24999,10,24999,Net Banking,Pending,1,SAVE10,Website,N
+ORD1173,Nisha Nair,nisha.nair172@example.com,9908186980,2025-11-28,01-12-2025,Mumbai,Maharashtra,India,Tablet,Electronics,5,499,0,2495,UPI,Cancelled,2,WELCOME,Mobile App,N
+ORD1174,Arjun Reddy,arjun.reddy173@example.com,9470405910,2025-08-26,27-08-2025,Hyderabad,Telangana,India,Smartwatch,Electronics,5,8999,10,44995,Cash,Delivered,1,WELCOME,Mobile App,N
+ORD1175,Sara Gupta,sara.gupta174@example.com,+9611275626,2025-08-22,23-08-2025,Delhi,Delhi,India,Smartwatch,Wearables,2,45999,10,91998,UPI,Cancelled,1,SAVE10,Website,N
+ORD1176,Meera Rao,meera.rao175@example.com,9287317728,2025-02-25,02-03-2025,Pune,Maharashtra,India,Headphones,Computers,2,8999,15,17998,cash,Shipped,4,WELCOME,Website,N
+ORD1177,Sara Singh,sara.singh176@example.com,,2025-01-15,19-01-2025,Hyderabad,Telangana,India,Laptop,Accessories,three,799,5,3995,Debit Card,Delivered,five,SAVE10,Marketplace,Y
+ORD1178,Diya Khan,diya.khan177@example.com,9820160169,2025-06-16,23-06-2025,Delhi,Delhi,India,Smartwatch,Computers,2,24999,15,49998,Net Banking,Returned,5,SAVE10,Mobile App,N
+ORD1179,Rohan Singh,rohan.singh178@example.com,9733688460,2025-08-23,24-08-2025,Kolkata,West Bengal,India,Headphones,Computers,5,799,0,3995,Credit Card,Cancelled,1,WELCOME,Mobile App,Y
+ORD1180,Ishaan Singh,ishaan.singh179@example.com,9512005439,2025-07-18,22-07-2025,Chennai,Tamil Nadu,India,Headphones,Wearables,4,45999,5,183996,Net Banking,Shipped,4,FESTIVE,Website,Y
+ORD1181,Ananya Sharma,,9620344871,2025-08-19,21-08-2025,Delhi,Delhi,India,Monitor,Wearables,5,499,15,2495,Cash, RETURNED,4,,Mobile App,Y
+ORD1182,Meera Khan,meera.khan181@example.com,9135106082,2025-10-17,20-10-2025,Bengaluru,Karnataka,India,Monitor,Computers,1,1599,5,1599,Cash,Pending,4,SAVE10,Marketplace,Y
+ORD1183,Aarav Das,aarav.das182@example.com,9686642360,2025-10-06,08-10-2025,DELHI ,Delhi,India,Tablet,,3,45999,5,137997,Debit Card,Delivered,4,   ,Mobile App,Y
+ORD1184,Nisha Gupta,nisha.gupta183@example.com,9863166250,2025-03-02,07-03-2025,Hyderabad,Telangana,India,Tablet,Accessories,2,799,5,1598,Credit Card,Shipped,1,FESTIVE,Marketplace,N
+ORD1185,Rohan Khan,rohan.khan184 @example.com,9714970148,2025-10-03,06-10-2025,Chennai,Tamil Nadu,India,Mobile Phone,Accessories,2,1299,15,2598,UPI,Cancelled,2,WELCOME,Website,Y
+ORD1186,Kabir Das,kabir.das185@example.com,9252655630,2025-06-14,not available,Pune,Maharashtra,India,Keyboard,Wearables,2,1599,15,3198,Cash,Delivered,1,,Marketplace,N
+ORD1187,Ananya Singh,ananya.singh186@example.com,9102655449,31/13/2025,15-07-2025,Pune,Maharashtra,India,Mobile Phone,Wearables,4,24999,10,99996,UPI,Pending,4,WELCOME,Mobile App,Y
+ORD1188,  ROHAN GUPTA ,rohan.gupta187@example.com,9687670209,2025-05-18,23-05-2025,Hyderabad,Telangana,India,Headphones,Wearables,three,1599,10,4797,UPI,Delivered,1,,Website,Y
+ORD1189,Aarav Nair,aarav.nair188@example.com,9317237515,2025-03-22,28-03-2025,Kolkata,West Bengal,India,Headphones,Computers,4,24999,5,99996,Debit Card,Delivered,3,FESTIVE,Website,N
+ORD1190,Kabir Khan,kabir.khan189@example.com,9879524067,2025-11-29,05-12-2025,Pune,Maharashtra,India,Monitor,Wearables,2,₹499,0,N/A,UPI,Delivered,2,,Website,Y
+ORD1191,Sara Sharma,sara.sharma190@example.com,9108657116,26-04-2025,02-05-2025,Chennai,Tamil Nadu,India,Mouse,Electronics,5,8999,15,44995,Credit Card,Returned,1,WELCOME,Mobile App,Y
+ORD1192,Ananya Khan,ananya.khan191@example.com,9247241457,2025-02-22,26-02-2025,Pune,Maharashtra,India,Headphones,Accessories,1,1299,0,1299,Net Banking,Pending,1,WELCOME,Mobile App,N
+ORD1193,Nisha Das,nisha.das192@example.com,9333264702,2025-04-20,21-04-2025,Pune,Maharashtra,India,Mobile Phone,Accessories,2,24999,0,49998,Net Banking,Returned,five,,Mobile App,Y
+ORD1194,Arjun Singh,arjun.singh193@example.com,9744253537,2025-05-22,28-05-2025,Mumbai,Maharashtra,India,Keyboard,Electronics,1,799,10,799,Credit Card,Pending,5,WELCOME,Marketplace,N
+ORD1195,Meera Das,meera.das194@example.com,9514341484,2025-11-27,28-11-2025,Delhi,Delhi,India,Monitor,Wearables,1,1599,0,1599,Net Banking,Delivered,3,FESTIVE,Website,N
+ORD1196,Arjun Reddy,arjun.reddy195@example.com,9918970742,2025-10-19,23-10-2025,KOLKATA ,West Bengal,India,Mobile Phone,Electronics,4,1299,0,5196,UPI,Cancelled,2,SAVE10,Website,N
+ORD1197,Kabir Nair,kabir.nair196@example.com,9853563434,2025-05-27,31-05-2025,Chennai,Tamil Nadu,India,Mobile Phone,Accessories,5,1599,10,7995,UPI,Cancelled,1,   ,Website,N
+ORD1198,Kabir Iyer,kabir.iyer197@example.com,9162176039,2025-10-28,30-10-2025,Hyderabad,Telangana,India,Mobile Phone,Wearables,1,1299,0,1299,Cash,Pending,5,SAVE10,Mobile App,Y
+ORD1199,Aarav Reddy,aarav.reddy198@example.com,,2025-01-07,10-01-2025,Bengaluru,Karnataka,India,Keyboard,Accessories,three,8999,10%,17998,Credit Card, CANCELLED,1,SAVE10,Mobile App,N
+ORD1200,Nisha Patel,nisha.patel199@example.com,9632734398,2025-09-26,30-09-2025,Delhi,Delhi,India,Mouse,Electronics,1,1299,15,1299,Net Banking,Shipped,3,WELCOME,Mobile App,Y
+ORD1201,Arjun Sharma,,9147285340,2025-12-12,19-12-2025,Chennai,Tamil Nadu,India,Laptop,Accessories,1,799,0,799,cash,Cancelled,4,WELCOME,Website,Y
+ORD1202,Ananya Iyer,ananya.iyer201@example.com,9546952114,2025-12-02,08-12-2025,Chennai,Tamil Nadu,India,Mouse,Computers,4,799,0,3196,Net Banking,Cancelled,1,SAVE10,Website,Y
+ORD1203,Diya Das,diya.das202@example.com,9403124688,2025-09-22,29-09-2025,Kolkata,West Bengal,India,Keyboard,Computers,1,24999,0,24999,Net Banking,Returned,1,FESTIVE,Website,N
+ORD1204,Sara Gupta,sara.gupta203@example.com,+9735323297,2025-06-05,09-06-2025,Chennai,Tamil Nadu,India,Monitor,Accessories,5,799,5,3995,UPI,Returned,1,WELCOME,Marketplace,N
+ORD1205,  AARAV NAIR ,aarav.nair204@example.com,9892510222,2025-12-22,28-12-2025,Pune,Maharashtra,India,Keyboard,Electronics,1,1299,5,1299,Net Banking,Shipped,4,,Website,Y
+ORD1206,Meera Rao,meera.rao205@example.com,9543516366,2025-05-24,30-05-2025,Pune,,India,Mouse,Wearables,1,499,0,499,Net Banking,Delivered,5,WELCOME,Marketplace,N
+ORD1207,Kabir Reddy,kabir.reddy206@example.com,9354231714,2025-10-31,03-11-2025,Bengaluru,Karnataka,India,Keyboard,Computers,5,499,15,2495,Debit Card,Cancelled,4,FESTIVE,Website,Y
+ORD1208,Ishaan Patel,ishaan.patel207 @example.com,9276496293,2025-03-11,15-03-2025,Mumbai,Maharashtra,India,Smartwatch,Computers,5,499,15,2495,UPI,Pending,3,WELCOME,Mobile App,N
+ORD1209,Ishaan Khan,ishaan.khan208@example.com,9987325945,2025-05-16,22-05-2025,HYDERABAD ,Telangana,India,Laptop,,1,499,10,499,Credit Card,Delivered,five,FESTIVE,Mobile App,Y
+ORD1210,Ishaan Sharma,ishaan.sharma209@example.com,9534212844,03-06-2025,10-06-2025,Pune,Maharashtra,India,Smartwatch,Accessories,three,1599,0,4797,Cash,Delivered,2,SAVE10,Website,Y
+ORD1211,Kabir Gupta,kabir.gupta210@example.com,9836893185,2025-04-24,30-04-2025,Kolkata,West Bengal,India,Mobile Phone,Computers,2,799,0,N/A,UPI,Delivered,2,   ,Website,Y
+ORD1212,Sara Sharma,sara.sharma211@example.com,9280377032,2025-06-19,24-06-2025,Kolkata,West Bengal,India,Tablet,Wearables,1,499,15,499,UPI,Returned,4,WELCOME,Mobile App,Y
+ORD1213,Ishaan Sharma,ishaan.sharma212@example.com,9759391912,2025-05-21,26-05-2025,Mumbai,Maharashtra,India,Monitor,Computers,3,24999,15,74997,Cash,Pending,4,SAVE10,Website,N
+ORD1214,Arjun Iyer,arjun.iyer213@example.com,9777267364,2025-03-12,19-03-2025,Hyderabad,Telangana,India,Laptop,Wearables,4,799,10,3196,Cash,Pending,4,FESTIVE,Marketplace,N
+ORD1215,Ananya Singh,ananya.singh214@example.com,9335171142,2025-05-19,20-05-2025,Hyderabad,Telangana,India,Keyboard,Electronics,2,499,15,998,Net Banking,Cancelled,5,WELCOME,Website,Y
+ORD1216,Arjun Sharma,arjun.sharma215@example.com,9920392140,2025-12-03,05-12-2025,Mumbai,Maharashtra,India,Tablet,Computers,2,1299,5,2598,Credit Card,Shipped,5,FESTIVE,Marketplace,N
+ORD1217,Nisha Reddy,nisha.reddy216@example.com,9704633564,2025-01-15,17-01-2025,Chennai,Tamil Nadu,India,Smartwatch,Computers,3,₹45999,5,137997,Cash, DELIVERED,1,SAVE10,Website,Y
+ORD1218,Ananya Singh,ananya.singh217@example.com,9316320731,31/13/2025,04-10-2025,Bengaluru,Karnataka,India,Headphones,Computers,4,499,5,1996,Debit Card,Delivered,1,WELCOME,Marketplace,Y
+ORD1219,Ananya Patel,ananya.patel218@example.com,9501140044,2025-02-26,04-03-2025,Kolkata,West Bengal,India,Tablet,Electronics,5,1599,10,7995,Debit Card,Cancelled,2,WELCOME,Marketplace,N
+ORD1220,Ananya Reddy,ananya.reddy219@example.com,9859331874,2025-11-24,29-11-2025,Kolkata,West Bengal,India,Mouse,Accessories,4,8999,5,35996,Cash,Cancelled,3,WELCOME,Website,Y
+ORD1221,Nisha Sharma,,,2025-10-21,26-10-2025,Pune,Maharashtra,India,Mouse,Accessories,three,1599,0,6396,Cash,Shipped,3,SAVE10,Website,N
+ORD1222,  ANANYA DAS ,ananya.das221@example.com,9112235959,2025-03-27,30-03-2025,DELHI ,Delhi,India,Monitor,Accessories,1,1599,0,1599,Debit Card,Cancelled,1,SAVE10,Website,N
+ORD1223,Sara Nair,sara.nair222@example.com,9477131597,2025-08-03,not available,Hyderabad,Telangana,India,Tablet,Electronics,2,24999,15,49998,Net Banking,Shipped,2,,Website,Y
+ORD1224,Diya Patel,diya.patel223@example.com,9467013765,2025-01-11,13-01-2025,Delhi,Delhi,India,Tablet,Accessories,3,1299,0,3897,Net Banking,Delivered,3,,Marketplace,Y
+ORD1225,Kabir Reddy,kabir.reddy224@example.com,9157505040,2025-12-01,02-12-2025,Hyderabad,Telangana,India,Mouse,Accessories,2,45999,5,91998,Cash,Pending,five,   ,Marketplace,N
+ORD1226,Kabir Singh,kabir.singh225@example.com,9690195758,2025-05-02,09-05-2025,Delhi,Delhi,India,Smartwatch,Accessories,1,499,0,499,debit card,Delivered,4,SAVE10,Mobile App,N
+ORD1227,Ishaan Khan,ishaan.khan226@example.com,9187978213,2025-02-19,23-02-2025,Mumbai,Maharashtra,India,Mobile Phone,Computers,1,799,15,799,Cash,Returned,3,SAVE10,Marketplace,N
+ORD1228,Ishaan Das,ishaan.das227@example.com,9147907058,2025-07-09,12-07-2025,Mumbai,Maharashtra,India,Smartwatch,Wearables,4,1299,10,5196,Credit Card,Cancelled,5,SAVE10,Website,Y
+ORD1229,Arjun Nair,arjun.nair228@example.com,9912239392,09-12-2025,14-12-2025,Bengaluru,Karnataka,India,Monitor,Electronics,3,1599,15,4797,Net Banking,Returned,5,,Marketplace,Y
+ORD1230,Aarav Rao,aarav.rao229@example.com,9713342728,2025-06-03,08-06-2025,Hyderabad,Telangana,India,Headphones,Electronics,1,24999,15,24999,Credit Card,Shipped,2,WELCOME,Website,Y
+ORD1231,Ishaan Singh,ishaan.singh230 @example.com,9376903372,2025-02-10,13-02-2025,Hyderabad,Telangana,India,Mobile Phone,Electronics,4,799,15,3196,Net Banking,Returned,5,FESTIVE,Mobile App,N
+ORD1232,Arjun Nair,arjun.nair231@example.com,9220816186,2025-01-07,11-01-2025,Kolkata,West Bengal,India,Headphones,Accessories,three,45999,10%,N/A,UPI,Pending,1,FESTIVE,Marketplace,N
+ORD1233,Sara Singh,sara.singh232@example.com,+9753868135,2025-05-16,20-05-2025,Hyderabad,Telangana,India,Laptop,Accessories,4,8999,10,35996,Cash,Shipped,5,,Website,N
+ORD1234,Sara Khan,sara.khan233@example.com,9499905152,2025-12-20,21-12-2025,Delhi,Delhi,India,Mouse,Computers,2,499,10,998,Debit Card,Returned,1,WELCOME,Website,N
+ORD1235,Kabir Singh,kabir.singh234@example.com,9793159203,2025-08-15,16-08-2025,PUNE ,Maharashtra,India,Monitor,,3,1299,5,3897,Cash, RETURNED,5,FESTIVE,Website,Y
+ORD1236,Ishaan Rao,ishaan.rao235@example.com,9710607239,2025-06-09,10-06-2025,Bengaluru,Karnataka,India,Headphones,Accessories,5,24999,5,124995,UPI,Shipped,1,,Website,N
+ORD1237,Sara Rao,sara.rao236@example.com,9526213526,2025-04-12,18-04-2025,Pune,Maharashtra,India,Mobile Phone,Electronics,3,1299,5,3897,Debit Card,Returned,5,,Website,N
+ORD1238,Ishaan Khan,ishaan.khan237@example.com,9904190892,2025-10-10,17-10-2025,Chennai,Tamil Nadu,India,Mobile Phone,Computers,3,1299,0,3897,Cash,Delivered,2,WELCOME,Website,Y
+ORD1239,  KABIR RAO ,kabir.rao238@example.com,9121531054,2025-04-16,23-04-2025,Pune,Maharashtra,India,Laptop,Wearables,3,8999,5,26997,Credit Card,Pending,1,   ,Mobile App,N
+ORD1240,Kabir Gupta,kabir.gupta239@example.com,9592845370,2025-12-30,02-01-2026,Pune,Maharashtra,India,Monitor,Wearables,3,24999,10,74997,Net Banking,Pending,4,SAVE10,Website,N
+ORD1241,Rohan Khan,,9834883010,2025-11-28,29-11-2025,Chennai,Tamil Nadu,India,Smartwatch,Electronics,5,45999,10,229995,Debit Card,Cancelled,five,FESTIVE,Marketplace,N
+ORD1242,Meera Sharma,meera.sharma241@example.com,9964823687,2025-03-18,25-03-2025,Mumbai,Maharashtra,India,Tablet,Computers,5,1599,5,7995,UPI,Returned,3,FESTIVE,Mobile App,N
+ORD1243,Nisha Iyer,nisha.iyer242@example.com,,2025-01-19,25-01-2025,Hyderabad,Telangana,India,Monitor,Wearables,three,8999,10,44995,Net Banking,Cancelled,2,WELCOME,Mobile App,Y
+ORD1244,Arjun Reddy,arjun.reddy243@example.com,9829835592,2025-03-07,10-03-2025,Hyderabad,Telangana,India,Mobile Phone,Accessories,3,₹8999,10,26997,Credit Card,Cancelled,4,FESTIVE,Mobile App,N
+ORD1245,Diya Das,diya.das244@example.com,9157635190,2025-05-31,07-06-2025,Chennai,Tamil Nadu,India,Mobile Phone,Wearables,4,1599,5,6396,Net Banking,Delivered,4,FESTIVE,Mobile App,Y
+ORD1246,Ananya Nair,ananya.nair245@example.com,9711392447,2025-03-19,23-03-2025,Kolkata,West Bengal,India,Headphones,Computers,2,799,5,1598,UPI,Returned,3,WELCOME,Mobile App,Y
+ORD1247,Ishaan Singh,ishaan.singh246@example.com,9920858166,2025-08-20,22-08-2025,Bengaluru,,India,Smartwatch,Electronics,3,799,5,2397,Net Banking,Returned,4,,Mobile App,N
+ORD1248,Meera Gupta,meera.gupta247@example.com,9115115189,03-01-2025,06-01-2025,HYDERABAD ,Telangana,India,Monitor,Electronics,1,45999,0,45999,Credit Card,Shipped,3,FESTIVE,Website,Y
+ORD1249,Ishaan Patel,ishaan.patel248@example.com,9984595578,31/13/2025,16-09-2025,Hyderabad,Telangana,India,Keyboard,Computers,5,1299,15,6495,Net Banking,Pending,5,FESTIVE,Mobile App,Y
+ORD1250,Meera Reddy,meera.reddy249@example.com,9971887294,2025-09-08,12-09-2025,Delhi,Delhi,India,Laptop,Accessories,3,1599,5,4797,Credit Card,Shipped,1,WELCOME,Website,N
+ORD1250,Meera Reddy,meera.reddy249@example.com,9971887294,2025-09-08,12-09-2025,Delhi,Delhi,India,Laptop,Accessories,3,1599,5,4797,Credit Card,Shipped,1,WELCOME,Website,N
+ORD1252,Ishaan Iyer,ishaan.iyer251@example.com,9846456758,2025-05-10,16-05-2025,Chennai,Tamil Nadu,India,Laptop,Computers,4,8999,15,35996,UPI,Pending,3,WELCOME,Mobile App,Y
+ORD1253,Diya Patel,diya.patel252@example.com,9634443249,2025-11-13,15-11-2025,Chennai,Tamil Nadu,India,Monitor,Computers,1,1299,5,N/A,Debit Card, RETURNED,3,   ,Website,N
+ORD1254,Meera Sharma,meera.sharma253 @example.com,9113689561,2025-12-19,25-12-2025,Mumbai,Maharashtra,India,Mobile Phone,Electronics,three,1299,15,5196,Credit Card,Delivered,5,SAVE10,Marketplace,Y
+ORD1255,Rohan Khan,rohan.khan254@example.com,9598514021,2025-11-26,27-11-2025,Delhi,Delhi,India,Mobile Phone,Accessories,2,24999,0,49998,Debit Card,Cancelled,3,,Marketplace,Y
+ORD1256,  ISHAAN REDDY ,ishaan.reddy255@example.com,9452896879,2025-01-24,27-01-2025,Bengaluru,Karnataka,India,Smartwatch,Computers,1,1599,0,1599,Debit Card,Cancelled,2,SAVE10,Mobile App,N
+ORD1257,Sara Nair,sara.nair256@example.com,9796693603,2025-05-20,27-05-2025,Hyderabad,Telangana,India,Headphones,Electronics,4,8999,5,35996,UPI,Shipped,five,,Marketplace,N
+ORD1258,Nisha Nair,nisha.nair257@example.com,9936621291,2025-10-19,22-10-2025,Kolkata,West Bengal,India,Laptop,Accessories,4,799,15,3196,Cash,Delivered,4,,Website,Y
+ORD1259,Arjun Singh,arjun.singh258@example.com,9877145921,2025-12-02,07-12-2025,Delhi,Delhi,India,Monitor,Computers,3,499,0,1497,Cash,Shipped,4,FESTIVE,Marketplace,N
+ORD1260,Aarav Reddy,aarav.reddy259@example.com,9642849045,2025-10-13,not available,Mumbai,Maharashtra,India,Smartwatch,Wearables,5,499,5,2495,UPI,Returned,3,WELCOME,Mobile App,N
+ORD1261,Kabir Nair,,9977357994,2025-09-17,19-09-2025,BENGALURU ,Karnataka,India,Mobile Phone,,2,45999,15,91998,Net Banking,Returned,1,,Mobile App,N
+ORD1262,Kabir Nair,kabir.nair261@example.com,+9138474240,2025-09-12,17-09-2025,Bengaluru,Karnataka,India,Laptop,Electronics,1,499,10,499,Net Banking,Pending,2,,Mobile App,N
+ORD1263,Sara Gupta,sara.gupta262@example.com,9701457391,2025-01-28,04-02-2025,Kolkata,West Bengal,India,Smartwatch,Computers,2,1599,15,3198,UPI,Delivered,2,SAVE10,Mobile App,N
+ORD1264,Arjun Gupta,arjun.gupta263@example.com,9853869899,2025-11-21,22-11-2025,Kolkata,West Bengal,India,Laptop,Accessories,3,45999,15,137997,Credit Card,Returned,1,FESTIVE,Marketplace,Y
+ORD1265,Sara Iyer,sara.iyer264@example.com,,2025-03-03,06-03-2025,Mumbai,Maharashtra,India,Mobile Phone,Wearables,three,799,10%,3196,Net Banking,Delivered,4,,Marketplace,Y
+ORD1266,Aarav Rao,aarav.rao265@example.com,9564726604,2025-01-03,10-01-2025,Hyderabad,Telangana,India,Smartwatch,Accessories,5,8999,5,44995,Credit Card,Delivered,4,FESTIVE,Marketplace,N
+ORD1267,Kabir Gupta,kabir.gupta266@example.com,9415866432,08-11-2025,12-11-2025,Hyderabad,Telangana,India,Headphones,Accessories,2,1299,15,2598,Net Banking,Pending,3,   ,Marketplace,Y
+ORD1268,Rohan Gupta,rohan.gupta267@example.com,9821955780,2025-04-18,20-04-2025,Mumbai,Maharashtra,India,Headphones,Computers,5,8999,0,44995,Debit Card,Pending,4,,Marketplace,N
+ORD1269,Diya Sharma,diya.sharma268@example.com,9508956386,2025-08-05,07-08-2025,Kolkata,West Bengal,India,Laptop,Electronics,1,45999,5,45999,Debit Card,Shipped,3,FESTIVE,Website,Y
+ORD1270,Arjun Sharma,arjun.sharma269@example.com,9485132332,2025-06-01,08-06-2025,Pune,Maharashtra,India,Smartwatch,Electronics,2,1599,5,3198,Net Banking,Returned,2,FESTIVE,Marketplace,Y
+ORD1271,Ananya Rao,ananya.rao270@example.com,9157769665,2025-07-18,19-07-2025,Hyderabad,Telangana,India,Keyboard,Accessories,4,₹1599,15,6396,Credit Card, CANCELLED,5,WELCOME,Marketplace,Y
+ORD1272,Diya Reddy,diya.reddy271@example.com,9286611097,2025-08-18,24-08-2025,Delhi,Delhi,India,Mobile Phone,Wearables,2,8999,0,17998,Cash,Cancelled,5,FESTIVE,Website,Y
+ORD1273,  SARA REDDY ,sara.reddy272@example.com,9142885885,2025-05-11,13-05-2025,Chennai,Tamil Nadu,India,Mouse,Electronics,1,1299,10,1299,Cash,Pending,five,FESTIVE,Website,N
+ORD1274,Diya Rao,diya.rao273@example.com,9271122762,2025-04-23,27-04-2025,CHENNAI ,Tamil Nadu,India,Tablet,Electronics,2,45999,10,N/A,Credit Card,Shipped,3,FESTIVE,Mobile App,N
+ORD1275,Arjun Sharma,arjun.sharma274@example.com,9223181755,2025-11-13,19-11-2025,Mumbai,Maharashtra,India,Mouse,Wearables,5,24999,5,124995,Net Banking,Pending,2,SAVE10,Marketplace,N
+ORD1276,Arjun Khan,arjun.khan275@example.com,9126527569,2025-02-28,05-03-2025,Hyderabad,Telangana,India,Mouse,Wearables,three,1299,15,5196,upi,Cancelled,2,FESTIVE,Marketplace,Y
+ORD1277,Aarav Patel,aarav.patel276 @example.com,9326324885,2025-03-27,02-04-2025,Bengaluru,Karnataka,India,Monitor,Wearables,5,45999,0,229995,Credit Card,Pending,4,SAVE10,Marketplace,Y
+ORD1278,Diya Patel,diya.patel277@example.com,9158269903,2025-08-24,26-08-2025,Bengaluru,Karnataka,India,Keyboard,Electronics,3,499,5,1497,Debit Card,Returned,4,,Marketplace,N
+ORD1279,Diya Rao,diya.rao278@example.com,9106333920,2025-06-11,17-06-2025,Hyderabad,Telangana,India,Mobile Phone,Electronics,1,24999,0,24999,Debit Card,Pending,1,FESTIVE,Marketplace,N
+ORD1280,Sara Nair,sara.nair279@example.com,9524249629,31/13/2025,21-02-2025,Chennai,Tamil Nadu,India,Laptop,Wearables,3,1599,5,4797,Net Banking,Shipped,2,,Marketplace,N
+ORD1281,Ananya Sharma,,9694342064,2025-03-15,22-03-2025,Pune,Maharashtra,India,Headphones,Electronics,3,8999,0,26997,UPI,Pending,5,   ,Marketplace,Y
+ORD1282,Kabir Rao,kabir.rao281@example.com,9252960017,2025-04-18,20-04-2025,Delhi,Delhi,India,Headphones,Accessories,3,799,10,2397,Credit Card,Delivered,2,SAVE10,Marketplace,N
+ORD1283,Diya Khan,diya.khan282@example.com,9205444031,2025-10-09,11-10-2025,Pune,Maharashtra,India,Smartwatch,Computers,1,1299,10,1299,Credit Card,Shipped,1,FESTIVE,Marketplace,Y
+ORD1284,Ananya Singh,ananya.singh283@example.com,9808049250,2025-06-12,15-06-2025,Mumbai,Maharashtra,India,Headphones,Computers,4,24999,10,99996,Cash,Shipped,1,FESTIVE,Website,Y
+ORD1285,Ananya Reddy,ananya.reddy284@example.com,9829693657,2025-11-25,01-12-2025,Pune,Maharashtra,India,Mouse,Wearables,4,1299,15,5196,Cash,Cancelled,3,,Marketplace,Y
+ORD1286,Rohan Reddy,rohan.reddy285@example.com,9678336713,27-11-2025,29-11-2025,Mumbai,Maharashtra,India,Keyboard,Electronics,5,499,0,2495,UPI,Pending,1,,Marketplace,Y
+ORD1287,Arjun Das,arjun.das286@example.com,,2025-10-10,17-10-2025,BENGALURU ,Karnataka,India,Headphones,,three,45999,15,137997,Credit Card,Pending,3,WELCOME,Mobile App,Y
+ORD1288,Meera Singh,meera.singh287@example.com,9834612989,2025-07-06,08-07-2025,Hyderabad,,India,Headphones,Wearables,5,499,5,2495,Credit Card,Pending,5,WELCOME,Marketplace,N
+ORD1289,Sara Iyer,sara.iyer288@example.com,9167496657,2025-01-21,24-01-2025,Delhi,Delhi,India,Mouse,Accessories,2,1599,0,3198,Credit Card, PENDING,five,,Mobile App,N
+ORD1290,  ARJUN KHAN ,arjun.khan289@example.com,9996437267,2025-01-21,27-01-2025,Bengaluru,Karnataka,India,Keyboard,Accessories,3,499,15,1497,Cash,Cancelled,5,SAVE10,Marketplace,N
+ORD1291,Ananya Gupta,ananya.gupta290@example.com,+9622763616,2025-04-25,02-05-2025,Hyderabad,Telangana,India,Smartwatch,Electronics,5,24999,5,124995,Cash,Shipped,2,SAVE10,Marketplace,N
+ORD1292,Ananya Singh,ananya.singh291@example.com,9870197919,2025-03-18,25-03-2025,Mumbai,Maharashtra,India,Mobile Phone,Accessories,2,799,15,1598,Debit Card,Delivered,4,,Mobile App,Y
+ORD1293,Meera Sharma,meera.sharma292@example.com,9237315592,2025-03-24,29-03-2025,Chennai,Tamil Nadu,India,Headphones,Accessories,4,499,0,1996,Net Banking,Shipped,1,WELCOME,Mobile App,Y
+ORD1294,Aarav Khan,aarav.khan293@example.com,9192071758,2025-07-27,29-07-2025,Chennai,Tamil Nadu,India,Smartwatch,Wearables,5,45999,15,229995,Credit Card,Shipped,4,WELCOME,Marketplace,Y
+ORD1295,Ishaan Gupta,ishaan.gupta294@example.com,9586909856,2025-12-04,09-12-2025,Chennai,Tamil Nadu,India,Mobile Phone,Accessories,5,1299,15,N/A,Cash,Shipped,1,   ,Website,N
+ORD1296,Ishaan Das,ishaan.das295@example.com,9760080817,2025-03-18,23-03-2025,Kolkata,West Bengal,India,Laptop,Electronics,5,499,0,2495,Cash,Shipped,5,SAVE10,Marketplace,N
+ORD1297,Aarav Rao,aarav.rao296@example.com,9560588284,2025-08-04,not available,Chennai,Tamil Nadu,India,Smartwatch,Wearables,3,1599,10,4797,Net Banking,Pending,1,,Website,N
+ORD1298,Nisha Rao,nisha.rao297@example.com,9538781057,2025-04-30,03-05-2025,Hyderabad,Telangana,India,Monitor,Electronics,three,₹1299,10%,1299,Net Banking,Pending,1,SAVE10,Mobile App,Y
+ORD1299,Diya Reddy,diya.reddy298@example.com,9557490881,2025-06-11,17-06-2025,Pune,Maharashtra,India,Keyboard,Computers,4,1299,15,5196,Net Banking,Cancelled,5,FESTIVE,Marketplace,N
+ORD1300,Arjun Das,arjun.das299 @example.com,9291898710,2025-04-15,18-04-2025,KOLKATA ,West Bengal,India,Smartwatch,Computers,4,45999,10,183996,Net Banking,Cancelled,4,WELCOME,Marketplace,Y
+ORD1301,Ishaan Patel,,9330272673,2025-04-28,03-05-2025,Pune,Maharashtra,India,Tablet,Computers,4,1599,0,6396,credit card,Returned,1,SAVE10,Website,N
+ORD1302,Rohan Iyer,rohan.iyer301@example.com,9498181191,2025-08-11,12-08-2025,Chennai,Tamil Nadu,India,Laptop,Wearables,1,499,15,499,Net Banking,Pending,3,SAVE10,Website,N
+ORD1303,Arjun Khan,arjun.khan302@example.com,9309107461,2025-01-06,07-01-2025,Hyderabad,Telangana,India,Monitor,Accessories,2,1599,0,3198,Debit Card,Shipped,1,WELCOME,Website,N
+ORD1304,Kabir Nair,kabir.nair303@example.com,9729298787,2025-07-24,26-07-2025,Kolkata,West Bengal,India,Laptop,Electronics,3,8999,0,26997,Net Banking,Cancelled,5,FESTIVE,Mobile App,N
+ORD1305,Kabir Singh,kabir.singh304@example.com,9104994458,07-11-2025,10-11-2025,Mumbai,Maharashtra,India,Headphones,Wearables,2,24999,0,49998,Net Banking,Delivered,five,FESTIVE,Mobile App,Y
+ORD1306,Nisha Khan,nisha.khan305@example.com,9845382835,2025-09-20,24-09-2025,Kolkata,West Bengal,India,Tablet,Wearables,3,45999,5,137997,Debit Card,Returned,4,SAVE10,Mobile App,Y
+ORD1307,  MEERA IYER ,meera.iyer306@example.com,9959166755,2025-02-04,07-02-2025,Delhi,Delhi,India,Tablet,Computers,4,8999,0,35996,Debit Card, SHIPPED,3,SAVE10,Mobile App,N
+ORD1308,Ananya Gupta,ananya.gupta307@example.com,9334683594,2025-10-11,16-10-2025,Bengaluru,Karnataka,India,Keyboard,Accessories,2,24999,5,49998,Cash,Shipped,2,WELCOME,Mobile App,Y
+ORD1309,Nisha Gupta,nisha.gupta308@example.com,,2025-04-14,21-04-2025,Mumbai,Maharashtra,India,Mobile Phone,Electronics,three,1599,0,3198,Cash,Pending,1,   ,Mobile App,N
+ORD1310,Rohan Das,rohan.das309@example.com,9296357164,2025-06-11,18-06-2025,Chennai,Tamil Nadu,India,Keyboard,Wearables,4,45999,5,183996,Net Banking,Shipped,1,,Mobile App,Y
+ORD1311,Ishaan Das,ishaan.das310@example.com,9229244346,31/13/2025,03-07-2025,Chennai,Tamil Nadu,India,Smartwatch,Computers,4,1599,0,6396,UPI,Shipped,4,SAVE10,Mobile App,N
+ORD1312,Rohan Iyer,rohan.iyer311@example.com,9389274886,2025-05-13,17-05-2025,Chennai,Tamil Nadu,India,Mouse,Computers,2,45999,5,91998,Cash,Returned,2,,Marketplace,N
+ORD1313,Ishaan Singh,ishaan.singh312@example.com,9240809604,2025-07-25,30-07-2025,DELHI ,Delhi,India,Monitor,,3,24999,10,74997,Credit Card,Pending,4,,Website,Y
+ORD1314,Aarav Reddy,aarav.reddy313@example.com,9552604373,2025-03-18,22-03-2025,Kolkata,West Bengal,India,Headphones,Computers,4,1599,15,6396,Debit Card,Cancelled,5,SAVE10,Mobile App,Y
+ORD1315,Rohan Das,rohan.das314@example.com,9776309403,2025-03-25,26-03-2025,Pune,Maharashtra,India,Smartwatch,Computers,1,799,10,799,Debit Card,Cancelled,5,FESTIVE,Mobile App,Y
+ORD1316,Nisha Iyer,nisha.iyer315@example.com,9719392003,2025-03-04,09-03-2025,Hyderabad,Telangana,India,Headphones,Computers,3,1599,10,N/A,Debit Card,Pending,4,,Website,N
+ORD1317,Ishaan Reddy,ishaan.reddy316@example.com,9787818236,2025-05-27,03-06-2025,Chennai,Tamil Nadu,India,Mouse,Wearables,4,8999,15,35996,UPI,Delivered,2,FESTIVE,Website,N
+ORD1318,Rohan Singh,rohan.singh317@example.com,9792181541,2025-12-01,05-12-2025,Delhi,Delhi,India,Keyboard,Wearables,3,8999,10,26997,Net Banking,Pending,4,,Website,Y
+ORD1319,Meera Khan,meera.khan318@example.com,9898730065,2025-01-12,18-01-2025,Kolkata,West Bengal,India,Mobile Phone,Accessories,2,8999,5,17998,Cash,Delivered,1,SAVE10,Mobile App,Y
+ORD1320,Diya Patel,diya.patel319@example.com,+9381805975,2025-07-23,28-07-2025,Bengaluru,Karnataka,India,Headphones,Electronics,three,1599,15,7995,Debit Card,Shipped,2,FESTIVE,Mobile App,Y
+ORD1321,Aarav Gupta,,9449182252,2025-09-27,04-10-2025,Mumbai,Maharashtra,India,Smartwatch,Wearables,2,499,10,998,Net Banking,Returned,five,WELCOME,Marketplace,N
+ORD1322,Arjun Rao,arjun.rao321@example.com,9432496317,2025-11-22,25-11-2025,Pune,Maharashtra,India,Smartwatch,Accessories,5,24999,0,124995,Cash,Cancelled,3,,Mobile App,Y
+ORD1323,Ishaan Gupta,ishaan.gupta322 @example.com,9407908620,2025-01-06,10-01-2025,Delhi,Delhi,India,Laptop,Wearables,1,45999,15,45999,Debit Card,Delivered,4,   ,Marketplace,Y
+ORD1324,  MEERA NAIR ,meera.nair323@example.com,9701890658,04-01-2025,08-01-2025,Kolkata,West Bengal,India,Tablet,Accessories,5,1299,5,6495,Cash,Returned,2,FESTIVE,Website,N
+ORD1325,Nisha Khan,nisha.khan324@example.com,9405669440,2025-05-03,09-05-2025,Pune,Maharashtra,India,Keyboard,Wearables,5,₹1599,5,7995,UPI, SHIPPED,2,FESTIVE,Website,N
+ORD1326,Nisha Das,nisha.das325@example.com,9301637382,2025-08-20,23-08-2025,CHENNAI ,Tamil Nadu,India,Laptop,Accessories,3,8999,0,26997,net banking,Delivered,2,SAVE10,Mobile App,N
+ORD1327,Diya Reddy,diya.reddy326@example.com,9115810687,2025-08-13,17-08-2025,Mumbai,Maharashtra,India,Monitor,Computers,1,799,15,799,Debit Card,Returned,3,,Marketplace,Y
+ORD1328,Rohan Nair,rohan.nair327@example.com,9176648733,2025-02-11,16-02-2025,Delhi,Delhi,India,Smartwatch,Accessories,2,499,5,998,Debit Card,Returned,1,SAVE10,Marketplace,Y
+ORD1329,Aarav Iyer,aarav.iyer328@example.com,9594817420,2025-08-15,21-08-2025,Hyderabad,,India,Mobile Phone,Accessories,2,8999,15,17998,Cash,Cancelled,3,WELCOME,Marketplace,Y
+ORD1330,Rohan Das,rohan.das329@example.com,9785605643,2025-10-09,12-10-2025,Pune,Maharashtra,India,Monitor,Computers,5,499,0,2495,Credit Card,Delivered,2,,Mobile App,Y
+ORD1331,Kabir Iyer,kabir.iyer330@example.com,,2025-05-22,23-05-2025,Mumbai,Maharashtra,India,Smartwatch,Accessories,three,499,10%,2495,UPI,Shipped,2,,Website,N
+ORD1332,Ananya Reddy,ananya.reddy331@example.com,9853045356,2025-11-17,22-11-2025,Kolkata,West Bengal,India,Mobile Phone,Accessories,1,499,15,499,Credit Card,Cancelled,5,FESTIVE,Mobile App,Y
+ORD1333,Ishaan Khan,ishaan.khan332@example.com,9142400500,2025-12-19,23-12-2025,Bengaluru,Karnataka,India,Smartwatch,Computers,4,1299,15,5196,Credit Card,Pending,2,FESTIVE,Mobile App,N
+ORD1334,Diya Rao,diya.rao333@example.com,9266457342,2025-11-03,not available,Delhi,Delhi,India,Keyboard,Computers,5,799,10,3995,Cash,Delivered,5,,Marketplace,Y
+ORD1335,Nisha Iyer,nisha.iyer334@example.com,9444342661,2025-11-14,20-11-2025,Bengaluru,Karnataka,India,Mobile Phone,Wearables,3,1599,5,4797,Net Banking,Returned,5,WELCOME,Marketplace,N
+ORD1336,Diya Rao,diya.rao335@example.com,9807478862,2025-07-29,30-07-2025,Delhi,Delhi,India,Laptop,Accessories,3,499,5,1497,UPI,Shipped,1,,Website,Y
+ORD1337,Sara Rao,sara.rao336@example.com,9769983207,2025-10-20,26-10-2025,Bengaluru,Karnataka,India,Keyboard,Electronics,4,8999,10,N/A,Credit Card,Pending,five,   ,Website,N
+ORD1338,Aarav Gupta,aarav.gupta337@example.com,9699169292,2025-02-10,16-02-2025,Kolkata,West Bengal,India,Tablet,Computers,4,1599,0,6396,Net Banking,Cancelled,5,SAVE10,Marketplace,Y
+ORD1339,Arjun Patel,arjun.patel338@example.com,9208689641,2025-06-05,11-06-2025,KOLKATA ,West Bengal,India,Monitor,,1,799,5,799,Credit Card,Pending,2,WELCOME,Marketplace,N
+ORD1340,Sara Nair,sara.nair339@example.com,9211779101,2025-02-24,26-02-2025,Pune,Maharashtra,India,Headphones,Wearables,5,1299,10,6495,Credit Card,Pending,5,,Mobile App,N
+ORD1341,  KABIR GUPTA ,,9753278884,2025-06-16,18-06-2025,Chennai,Tamil Nadu,India,Monitor,Wearables,3,24999,10,74997,Debit Card,Returned,4,,Website,Y
+ORD1342,Ishaan Khan,ishaan.khan341@example.com,9107053228,31/13/2025,05-11-2025,Delhi,Delhi,India,Monitor,Accessories,three,45999,10,45999,UPI,Cancelled,5,WELCOME,Website,Y
+ORD1343,Rohan Gupta,rohan.gupta342@example.com,9725084928,02-07-2025,04-07-2025,Hyderabad,Telangana,India,Monitor,Computers,2,799,10,1598,UPI, PENDING,4,WELCOME,Marketplace,Y
+ORD1344,Sara Singh,sara.singh343@example.com,9979947812,2025-06-16,17-06-2025,Pune,Maharashtra,India,Keyboard,Electronics,4,799,15,3196,UPI,Delivered,3,FESTIVE,Mobile App,N
+ORD1345,Nisha Sharma,nisha.sharma344@example.com,9780631093,2025-03-03,10-03-2025,Kolkata,West Bengal,India,Tablet,Electronics,2,8999,10,17998,Net Banking,Delivered,3,WELCOME,Mobile App,Y
+ORD1346,Nisha Singh,nisha.singh345 @example.com,9641949014,2025-01-26,27-01-2025,Mumbai,Maharashtra,India,Monitor,Wearables,4,24999,10,99996,Cash,Shipped,2,FESTIVE,Website,N
+ORD1347,Rohan Patel,rohan.patel346@example.com,9527915151,2025-01-26,31-01-2025,Chennai,Tamil Nadu,India,Tablet,Accessories,5,24999,5,124995,Cash,Pending,2,,Mobile App,Y
+ORD1348,Meera Patel,meera.patel347@example.com,9385891368,2025-11-12,19-11-2025,Chennai,Tamil Nadu,India,Tablet,Computers,5,799,0,3995,UPI,Returned,4,FESTIVE,Mobile App,Y
+ORD1349,Aarav Khan,aarav.khan348@example.com,+9281736451,2025-06-26,29-06-2025,Delhi,Delhi,India,Smartwatch,Accessories,5,8999,15,44995,UPI,Shipped,2,FESTIVE,Website,Y
+ORD1350,Ishaan Khan,ishaan.khan349@example.com,9114746008,2025-01-28,31-01-2025,Bengaluru,Karnataka,India,Mobile Phone,Computers,2,45999,15,91998,Cash,Delivered,3,WELCOME,Marketplace,Y
+ORD1351,Rohan Rao,rohan.rao350@example.com,9618645569,2025-10-07,12-10-2025,Mumbai,Maharashtra,India,Headphones,Electronics,5,1599,15,7995,net banking,Pending,1,   ,Website,Y
+ORD1352,Aarav Das,aarav.das351@example.com,9803040905,2025-04-13,14-04-2025,DELHI ,Delhi,India,Mobile Phone,Wearables,5,₹1299,10,6495,Debit Card,Delivered,1,FESTIVE,Marketplace,N
+ORD1353,Diya Gupta,diya.gupta352@example.com,,2025-07-14,21-07-2025,Mumbai,Maharashtra,India,Mobile Phone,Accessories,three,8999,5,44995,Net Banking,Returned,five,SAVE10,Website,Y
+ORD1354,Kabir Reddy,kabir.reddy353@example.com,9119727026,2025-06-06,09-06-2025,Chennai,Tamil Nadu,India,Mouse,Computers,3,24999,10,74997,Credit Card,Pending,3,SAVE10,Marketplace,N
+ORD1355,Meera Reddy,meera.reddy354@example.com,9466990085,2025-01-16,20-01-2025,Hyderabad,Telangana,India,Headphones,Electronics,5,1299,15,6495,Net Banking,Pending,2,,Website,Y
+ORD1356,Sara Rao,sara.rao355@example.com,9241489248,2025-06-09,11-06-2025,Hyderabad,Telangana,India,Headphones,Accessories,5,1299,5,6495,Debit Card,Pending,2,,Website,Y
+ORD1357,Diya Reddy,diya.reddy356@example.com,9441017812,2025-02-04,11-02-2025,Delhi,Delhi,India,Headphones,Electronics,5,45999,10,229995,Cash,Returned,3,,Marketplace,N
+ORD1358,  ISHAAN SHARMA ,ishaan.sharma357@example.com,9918671750,2025-04-07,12-04-2025,Mumbai,Maharashtra,India,Keyboard,Accessories,1,799,5,N/A,Credit Card,Delivered,3,SAVE10,Marketplace,N
+ORD1359,Ananya Reddy,ananya.reddy358@example.com,9516032315,2025-09-15,19-09-2025,Mumbai,Maharashtra,India,Smartwatch,Accessories,5,24999,5,124995,Credit Card,Shipped,1,,Website,N
+ORD1360,Meera Patel,meera.patel359@example.com,9290136266,2025-04-24,28-04-2025,Hyderabad,Telangana,India,Smartwatch,Computers,2,1599,15,3198,Credit Card,Returned,4,SAVE10,Marketplace,N
+ORD1361,Nisha Singh,,9675696756,2025-06-10,15-06-2025,Pune,Maharashtra,India,Laptop,Electronics,4,45999,15,183996,Cash, DELIVERED,2,,Marketplace,Y
+ORD1362,Aarav Iyer,aarav.iyer361@example.com,9412651461,18-07-2025,22-07-2025,Chennai,Tamil Nadu,India,Tablet,Computers,5,1599,10,7995,Cash,Shipped,4,FESTIVE,Marketplace,Y
+ORD1363,Sara Patel,sara.patel362@example.com,9875936087,2025-09-22,27-09-2025,Pune,Maharashtra,India,Mobile Phone,Accessories,2,24999,5,49998,Cash,Returned,3,,Website,Y
+ORD1364,Diya Khan,diya.khan363@example.com,9447972640,2025-10-30,05-11-2025,Hyderabad,Telangana,India,Headphones,Electronics,three,24999,10%,49998,UPI,Returned,3,SAVE10,Marketplace,N
+ORD1365,Kabir Rao,kabir.rao364@example.com,9508673666,2025-09-19,20-09-2025,PUNE ,Maharashtra,India,Headphones,,5,799,5,3995,Credit Card,Shipped,2,   ,Mobile App,N
+ORD1366,Ishaan Patel,ishaan.patel365@example.com,9241273318,2025-08-17,19-08-2025,Delhi,Delhi,India,Laptop,Computers,3,8999,0,26997,Cash,Returned,4,SAVE10,Marketplace,N
+ORD1367,Sara Das,sara.das366@example.com,9540396677,2025-04-22,26-04-2025,Mumbai,Maharashtra,India,Mobile Phone,Electronics,5,8999,5,44995,Net Banking,Cancelled,5,WELCOME,Website,Y
+ORD1368,Ishaan Sharma,ishaan.sharma367@example.com,9816182084,2025-01-29,03-02-2025,Mumbai,Maharashtra,India,Keyboard,Computers,3,499,0,1497,UPI,Delivered,4,WELCOME,Website,N
+ORD1369,Arjun Reddy,arjun.reddy368 @example.com,9588915267,2025-12-05,11-12-2025,Chennai,Tamil Nadu,India,Mouse,Electronics,5,45999,0,229995,Debit Card,Cancelled,five,,Website,N
+ORD1370,Sara Reddy,sara.reddy369@example.com,9231021447,2025-10-09,15-10-2025,Kolkata,,India,Keyboard,Computers,1,1299,15,1299,Net Banking,Shipped,2,SAVE10,Website,Y
+ORD1371,Rohan Nair,rohan.nair370@example.com,9753741918,2025-12-19,not available,Hyderabad,Telangana,India,Mouse,Computers,5,1599,10,7995,Credit Card,Pending,5,,Marketplace,N
+ORD1372,Rohan Iyer,rohan.iyer371@example.com,9101697496,2025-04-03,04-04-2025,Hyderabad,Telangana,India,Laptop,Wearables,5,799,0,3995,Credit Card,Pending,4,,Website,N
+ORD1373,Meera Khan,meera.khan372@example.com,9373178728,31/13/2025,21-10-2025,Delhi,Delhi,India,Mobile Phone,Computers,2,499,10,998,Net Banking,Pending,3,SAVE10,Website,N
+ORD1374,Aarav Reddy,aarav.reddy373@example.com,9308322646,2025-07-22,25-07-2025,Delhi,Delhi,India,Mouse,Wearables,5,45999,15,229995,UPI,Shipped,4,WELCOME,Marketplace,N
+ORD1375,  KABIR SHARMA ,kabir.sharma374@example.com,,2025-10-02,07-10-2025,Kolkata,West Bengal,India,Keyboard,Computers,three,24999,0,74997,Credit Card,Pending,3,FESTIVE,Website,Y
+ORD1376,Arjun Reddy,arjun.reddy375@example.com,9713086866,2025-01-16,21-01-2025,Delhi,Delhi,India,Tablet,Accessories,3,24999,0,74997,debit card,Cancelled,1,FESTIVE,Mobile App,Y
+ORD1377,Rohan Iyer,rohan.iyer376@example.com,9663822282,2025-05-02,05-05-2025,Hyderabad,Telangana,India,Headphones,Electronics,3,24999,10,74997,UPI,Shipped,1,,Marketplace,Y
+ORD1378,Meera Gupta,meera.gupta377@example.com,+9619124046,2025-09-05,11-09-2025,KOLKATA ,West Bengal,India,Keyboard,Computers,5,799,5,3995,UPI,Pending,2,WELCOME,Marketplace,Y
+ORD1379,Aarav Khan,aarav.khan378@example.com,9147276808,2025-07-18,24-07-2025,Hyderabad,Telangana,India,Mobile Phone,Computers,5,₹499,15,N/A,UPI, DELIVERED,5,   ,Website,N
+ORD1380,Meera Khan,meera.khan379@example.com,9397050178,2025-04-18,23-04-2025,Pune,Maharashtra,India,Mouse,Wearables,3,799,0,2397,Debit Card,Shipped,2,FESTIVE,Website,Y
+ORD1381,Meera Rao,,9476151232,14-10-2025,19-10-2025,Chennai,Tamil Nadu,India,Mouse,Computers,5,499,5,2495,Debit Card,Pending,2,WELCOME,Website,N
+ORD1382,Aarav Reddy,aarav.reddy381@example.com,9131130659,2025-06-23,27-06-2025,Chennai,Tamil Nadu,India,Laptop,Electronics,5,24999,15,124995,UPI,Delivered,4,,Website,N
+ORD1383,Meera Rao,meera.rao382@example.com,9184337702,2025-07-02,09-07-2025,Chennai,Tamil Nadu,India,Smartwatch,Accessories,3,1299,0,3897,Cash,Delivered,4,FESTIVE,Marketplace,N
+ORD1384,Nisha Khan,nisha.khan383@example.com,9490250763,2025-04-29,03-05-2025,Hyderabad,Telangana,India,Headphones,Computers,2,799,10,1598,Cash,Returned,1,SAVE10,Mobile App,Y
+ORD1385,Ishaan Khan,ishaan.khan384@example.com,9924570922,2025-09-03,06-09-2025,Delhi,Delhi,India,Headphones,Electronics,4,1599,15,6396,UPI,Cancelled,five,SAVE10,Mobile App,N
+ORD1386,Nisha Iyer,nisha.iyer385@example.com,9688355778,2025-10-30,01-11-2025,Hyderabad,Telangana,India,Smartwatch,Wearables,three,799,0,3196,Debit Card,Shipped,5,,Mobile App,N
+ORD1387,Diya Singh,diya.singh386@example.com,9998451531,2025-12-22,26-12-2025,Chennai,Tamil Nadu,India,Mobile Phone,Wearables,2,799,10,1598,Net Banking,Delivered,4,WELCOME,Mobile App,N
+ORD1388,Nisha Nair,nisha.nair387@example.com,9451551922,2025-11-03,07-11-2025,Bengaluru,Karnataka,India,Laptop,Electronics,1,8999,5,8999,Credit Card,Pending,1,WELCOME,Marketplace,Y
+ORD1389,Nisha Singh,nisha.singh388@example.com,9580134151,2025-09-30,02-10-2025,Hyderabad,Telangana,India,Monitor,Computers,3,24999,10,74997,Net Banking,Cancelled,4,FESTIVE,Website,Y
+ORD1390,Ishaan Khan,ishaan.khan389@example.com,9167012825,2025-09-19,22-09-2025,Chennai,Tamil Nadu,India,Laptop,Electronics,4,1599,10,6396,UPI,Cancelled,1,WELCOME,Mobile App,N
+ORD1391,Kabir Nair,kabir.nair390@example.com,9685316847,2025-06-12,14-06-2025,PUNE ,Maharashtra,India,Headphones,,4,24999,5,99996,Credit Card,Pending,4,FESTIVE,Mobile App,Y
+ORD1392,  AARAV PATEL ,aarav.patel391 @example.com,9796202652,2025-12-10,11-12-2025,Delhi,Delhi,India,Headphones,Wearables,2,799,15,1598,Credit Card,Delivered,2,,Mobile App,N
+ORD1393,Kabir Rao,kabir.rao392@example.com,9980544989,2025-04-03,07-04-2025,Chennai,Tamil Nadu,India,Tablet,Computers,4,45999,5,183996,Credit Card,Returned,5,   ,Marketplace,N
+ORD1394,Kabir Rao,kabir.rao393@example.com,9718853630,2025-05-02,05-05-2025,Kolkata,West Bengal,India,Laptop,Electronics,5,1299,15,6495,Debit Card,Delivered,5,,Marketplace,Y
+ORD1395,Arjun Patel,arjun.patel394@example.com,9661950074,2025-09-27,02-10-2025,Mumbai,Maharashtra,India,Mobile Phone,Accessories,3,24999,15,74997,UPI,Pending,5,FESTIVE,Marketplace,Y
+ORD1396,Sara Rao,sara.rao395@example.com,9603834447,2025-10-01,06-10-2025,Delhi,Delhi,India,Mouse,Wearables,1,24999,10,24999,Debit Card,Cancelled,2,SAVE10,Marketplace,N
+ORD1397,Sara Singh,sara.singh396@example.com,,2025-10-16,21-10-2025,Pune,Maharashtra,India,Laptop,Computers,three,499,10%,1497,Debit Card, RETURNED,1,WELCOME,Marketplace,Y
+ORD1398,Nisha Khan,nisha.khan397@example.com,9395512122,2025-05-23,30-05-2025,Kolkata,West Bengal,India,Keyboard,Electronics,3,799,0,2397,Net Banking,Shipped,5,WELCOME,Marketplace,N
+ORD1399,Meera Das,meera.das398@example.com,9294142387,2025-03-31,07-04-2025,Delhi,Delhi,India,Laptop,Computers,3,1599,0,4797,Credit Card,Pending,2,,Mobile App,N
+ORD1400,Ishaan Iyer,ishaan.iyer399@example.com,9720362276,05-12-2025,11-12-2025,Mumbai,Maharashtra,India,Mouse,Electronics,4,8999,10,N/A,UPI,Delivered,2,,Mobile App,N
+ORD1401,Kabir Nair,,9609586681,2025-09-01,04-09-2025,Delhi,Delhi,India,Headphones,Wearables,5,799,0,3995,debit card,Returned,five,FESTIVE,Marketplace,Y
+ORD1402,Kabir Singh,kabir.singh401@example.com,9800150455,2025-09-30,07-10-2025,Bengaluru,Karnataka,India,Keyboard,Computers,3,1599,10,4797,Debit Card,Delivered,3,,Mobile App,Y
+ORD1403,Meera Rao,meera.rao402@example.com,9462287576,2025-12-11,17-12-2025,Pune,Maharashtra,India,Headphones,Computers,5,1599,0,7995,UPI,Delivered,1,,Website,Y
+ORD1404,Rohan Khan,rohan.khan403@example.com,9307317573,31/13/2025,18-08-2025,PUNE ,Maharashtra,India,Laptop,Electronics,3,799,0,2397,Net Banking,Shipped,5,SAVE10,Marketplace,Y
+ORD1405,Nisha Reddy,nisha.reddy404@example.com,9219019007,2025-11-06,12-11-2025,Bengaluru,Karnataka,India,Headphones,Computers,2,24999,10,49998,Cash,Delivered,4,FESTIVE,Mobile App,N
+ORD1406,Aarav Nair,aarav.nair405@example.com,9517245798,2025-03-24,27-03-2025,Delhi,Delhi,India,Laptop,Computers,1,₹1299,10,1299,Credit Card,Returned,1,,Website,N
+ORD1407,Ishaan Rao,ishaan.rao406@example.com,+9925393205,2025-11-27,01-12-2025,Mumbai,Maharashtra,India,Monitor,Electronics,4,499,15,1996,Debit Card,Delivered,1,   ,Website,N
+ORD1408,Ishaan Sharma,ishaan.sharma407@example.com,9140625696,2025-08-17,not available,Kolkata,West Bengal,India,Tablet,Computers,three,24999,5,24999,Debit Card,Returned,5,SAVE10,Marketplace,N
+ORD1409,  DIYA RAO ,diya.rao408@example.com,9342501204,2025-08-12,13-08-2025,Hyderabad,Telangana,India,Tablet,Wearables,4,1599,0,6396,Net Banking,Pending,3,FESTIVE,Marketplace,N
+ORD1410,Arjun Gupta,arjun.gupta409@example.com,9186389815,2025-01-29,05-02-2025,Hyderabad,Telangana,India,Smartwatch,Computers,1,1299,5,1299,Credit Card,Pending,1,,Marketplace,Y
+ORD1411,Ananya Das,ananya.das410@example.com,9191120392,2025-12-23,29-12-2025,Delhi,,India,Smartwatch,Accessories,4,499,5,1996,UPI,Shipped,1,WELCOME,Mobile App,N
+ORD1412,Arjun Das,arjun.das411@example.com,9117629000,2025-10-04,05-10-2025,Bengaluru,Karnataka,India,Mouse,Electronics,3,24999,10,74997,UPI,Returned,1,WELCOME,Marketplace,N
+ORD1413,Nisha Iyer,nisha.iyer412@example.com,9177345357,2025-10-02,03-10-2025,Pune,Maharashtra,India,Headphones,Wearables,2,8999,0,17998,Cash,Pending,1,WELCOME,Marketplace,Y
+ORD1414,Diya Das,diya.das413@example.com,9756298806,2025-03-30,01-04-2025,Bengaluru,Karnataka,India,Mobile Phone,Electronics,1,1299,0,1299,Cash,Pending,5,WELCOME,Website,Y
+ORD1415,Diya Singh,diya.singh414 @example.com,9686139340,2025-06-22,24-06-2025,Hyderabad,Telangana,India,Mouse,Accessories,4,1299,0,5196,Net Banking, SHIPPED,3,SAVE10,Website,N
+ORD1416,Ananya Rao,ananya.rao415@example.com,9277173978,2025-08-01,05-08-2025,Mumbai,Maharashtra,India,Monitor,Electronics,2,8999,5,17998,UPI,Pending,4,WELCOME,Website,N
+ORD1417,Diya Singh,diya.singh416@example.com,9404654428,2025-01-04,08-01-2025,BENGALURU ,Karnataka,India,Smartwatch,,1,799,5,799,Credit Card,Cancelled,five,,Mobile App,Y
+ORD1418,Ishaan Das,ishaan.das417@example.com,9757183487,2025-11-09,10-11-2025,Mumbai,Maharashtra,India,Keyboard,Computers,1,45999,15,45999,UPI,Pending,2,WELCOME,Website,Y
+ORD1419,Meera Das,meera.das418@example.com,,05-07-2025,11-07-2025,Chennai,Tamil Nadu,India,Monitor,Computers,three,45999,0,229995,Credit Card,Delivered,2,,Mobile App,Y
+ORD1420,Ananya Khan,ananya.khan419@example.com,9325045286,2025-12-10,14-12-2025,Mumbai,Maharashtra,India,Keyboard,Computers,1,499,15,499,UPI,Delivered,1,WELCOME,Website,Y
+ORD1421,Meera Das,,9736413935,2025-09-21,26-09-2025,Hyderabad,Telangana,India,Mouse,Wearables,1,499,5,N/A,Debit Card,Shipped,1,   ,Website,Y
+ORD1422,Meera Patel,meera.patel421@example.com,9605721937,2025-07-31,05-08-2025,Mumbai,Maharashtra,India,Smartwatch,Electronics,2,24999,15,49998,Credit Card,Shipped,5,,Website,N
+ORD1423,Meera Gupta,meera.gupta422@example.com,9389582299,2025-03-11,13-03-2025,Delhi,Delhi,India,Mouse,Accessories,4,8999,0,35996,Net Banking,Delivered,3,WELCOME,Website,N
+ORD1424,Ananya Iyer,ananya.iyer423@example.com,9416927261,2025-08-03,08-08-2025,Hyderabad,Telangana,India,Headphones,Accessories,2,1599,5,3198,UPI,Returned,5,,Website,N
+ORD1425,Kabir Iyer,kabir.iyer424@example.com,9366106987,2025-08-25,28-08-2025,Kolkata,West Bengal,India,Tablet,Accessories,3,499,5,1497,Net Banking,Delivered,4,SAVE10,Website,N
+ORD1426,  ARJUN NAIR ,arjun.nair425@example.com,9614611532,2025-09-16,23-09-2025,Pune,Maharashtra,India,Mobile Phone,Wearables,1,24999,15,24999,credit card,Delivered,5,SAVE10,Marketplace,N
+ORD1427,Meera Patel,meera.patel426@example.com,9117104881,2025-03-09,13-03-2025,Mumbai,Maharashtra,India,Keyboard,Accessories,3,1299,15,3897,Net Banking,Pending,1,,Mobile App,Y
+ORD1428,Ananya Das,ananya.das427@example.com,9855809082,2025-12-27,02-01-2026,Kolkata,West Bengal,India,Laptop,Electronics,4,799,15,3196,Debit Card,Pending,1,FESTIVE,Mobile App,N
+ORD1429,Meera Patel,meera.patel428@example.com,9766208705,2025-11-10,13-11-2025,Pune,Maharashtra,India,Laptop,Computers,5,45999,0,229995,UPI,Returned,3,,Marketplace,Y
+ORD1430,Arjun Patel,arjun.patel429@example.com,9702109541,2025-07-07,13-07-2025,DELHI ,Delhi,India,Monitor,Accessories,three,8999,10%,17998,Credit Card,Pending,1,,Marketplace,Y
+ORD1431,Rohan Rao,rohan.rao430@example.com,9830387900,2025-04-26,30-04-2025,Kolkata,West Bengal,India,Keyboard,Electronics,3,1299,0,3897,Debit Card,Cancelled,4,,Marketplace,Y
+ORD1432,Arjun Khan,arjun.khan431@example.com,9585308092,2025-12-30,04-01-2026,Hyderabad,Telangana,India,Mouse,Electronics,5,8999,5,44995,Cash,Delivered,1,,Website,N
+ORD1433,Diya Reddy,diya.reddy432@example.com,9632928920,2025-02-25,27-02-2025,Bengaluru,Karnataka,India,Monitor,Electronics,2,₹1299,10,2598,Cash, PENDING,five,,Mobile App,N
+ORD1434,Meera Patel,meera.patel433@example.com,9123661636,2025-11-27,04-12-2025,Hyderabad,Telangana,India,Monitor,Computers,1,1299,15,1299,Net Banking,Cancelled,3,,Marketplace,N
+ORD1435,Rohan Reddy,rohan.reddy434@example.com,9947469747,31/13/2025,08-06-2025,Hyderabad,Telangana,India,Monitor,Wearables,5,799,10,3995,Debit Card,Delivered,2,   ,Mobile App,N
+ORD1436,Arjun Khan,arjun.khan435@example.com,+9295722203,2025-11-13,15-11-2025,Mumbai,Maharashtra,India,Headphones,Accessories,2,8999,5,17998,UPI,Delivered,3,WELCOME,Mobile App,N
+ORD1437,Aarav Gupta,aarav.gupta436@example.com,9469202923,2025-04-05,07-04-2025,Delhi,Delhi,India,Mouse,Wearables,2,45999,5,91998,Net Banking,Cancelled,1,SAVE10,Mobile App,N
+ORD1438,Ishaan Sharma,ishaan.sharma437 @example.com,9892952947,16-03-2025,21-03-2025,Kolkata,West Bengal,India,Mouse,Computers,4,1299,15,5196,Debit Card,Pending,2,,Mobile App,Y
+ORD1439,Arjun Patel,arjun.patel438@example.com,9430800749,2025-09-03,04-09-2025,Pune,Maharashtra,India,Tablet,Accessories,1,799,15,799,Debit Card,Delivered,3,SAVE10,Marketplace,Y
+ORD1440,Rohan Iyer,rohan.iyer439@example.com,9124211427,2025-09-27,28-09-2025,Chennai,Tamil Nadu,India,Smartwatch,Electronics,2,1599,15,3198,Credit Card,Returned,3,SAVE10,Marketplace,N
+ORD1441,Kabir Gupta,,,2025-03-17,20-03-2025,Hyderabad,Telangana,India,Mouse,Computers,three,1299,10,5196,Cash,Pending,1,WELCOME,Marketplace,N
+ORD1442,Ishaan Nair,ishaan.nair441@example.com,9882334208,2025-08-01,05-08-2025,Pune,Maharashtra,India,Headphones,Electronics,4,1299,5,N/A,Credit Card,Cancelled,4,FESTIVE,Website,N
+ORD1443,  ROHAN NAIR ,rohan.nair442@example.com,9287789943,2025-01-04,09-01-2025,BENGALURU ,Karnataka,India,Smartwatch,,4,8999,5,35996,Credit Card,Returned,3,,Website,N
+ORD1444,Arjun Das,arjun.das443@example.com,9341076755,2025-10-27,28-10-2025,Kolkata,West Bengal,India,Laptop,Accessories,3,24999,10,74997,Debit Card,Returned,1,FESTIVE,Mobile App,Y
+ORD1445,Diya Khan,diya.khan444@example.com,9629408646,2025-12-19,not available,Hyderabad,Telangana,India,Mouse,Wearables,2,499,15,998,Debit Card,Returned,1,FESTIVE,Marketplace,Y
+ORD1446,Aarav Reddy,aarav.reddy445@example.com,9443254980,2025-05-13,17-05-2025,Kolkata,West Bengal,India,Headphones,Computers,2,45999,5,91998,UPI,Cancelled,3,,Marketplace,N
+ORD1447,Diya Rao,diya.rao446@example.com,9308107088,2025-05-29,05-06-2025,Bengaluru,Karnataka,India,Headphones,Electronics,3,45999,5,137997,Net Banking,Cancelled,3,FESTIVE,Mobile App,N
+ORD1448,Ishaan Sharma,ishaan.sharma447@example.com,9247048346,2025-10-01,06-10-2025,Bengaluru,Karnataka,India,Keyboard,Computers,5,1299,15,6495,Cash,Cancelled,2,SAVE10,Website,Y
+ORD1449,Arjun Singh,arjun.singh448@example.com,9840509085,2025-04-24,01-05-2025,Chennai,Tamil Nadu,India,Mobile Phone,Wearables,2,1599,15,3198,UPI,Delivered,five,   ,Mobile App,N
+ORD1450,Sara Singh,sara.singh449@example.com,9661697010,2025-12-20,27-12-2025,Delhi,Delhi,India,Mouse,Accessories,3,799,10,2397,UPI,Delivered,2,WELCOME,Marketplace,Y
+ORD1451,Meera Reddy,meera.reddy450@example.com,9184401435,2025-04-27,01-05-2025,Pune,Maharashtra,India,Mobile Phone,Electronics,3,799,0,2397,cash, RETURNED,1,WELCOME,Website,Y
+ORD1452,Aarav Das,aarav.das451@example.com,9227691754,2025-12-04,07-12-2025,Kolkata,,India,Laptop,Electronics,three,45999,10,229995,UPI,Delivered,1,WELCOME,Marketplace,Y
+ORD1453,Diya Reddy,diya.reddy452@example.com,9901224008,2025-12-10,13-12-2025,Mumbai,Maharashtra,India,Mouse,Computers,3,499,5,1497,Net Banking,Pending,2,SAVE10,Website,Y
+ORD1454,Ishaan Rao,ishaan.rao453@example.com,9104648146,2025-04-22,28-04-2025,Chennai,Tamil Nadu,India,Mobile Phone,Accessories,2,1299,15,2598,Debit Card,Pending,2,,Marketplace,Y
+ORD1455,Meera Rao,meera.rao454@example.com,9344334478,2025-07-01,05-07-2025,Mumbai,Maharashtra,India,Mobile Phone,Computers,4,24999,0,99996,Cash,Delivered,5,WELCOME,Mobile App,N
+ORD1456,Aarav Patel,aarav.patel455@example.com,9452311239,2025-05-28,01-06-2025,PUNE ,Maharashtra,India,Mobile Phone,Wearables,5,8999,10,44995,Cash,Pending,3,,Website,N
+ORD1457,Diya Das,diya.das456@example.com,9829211472,08-08-2025,11-08-2025,Delhi,Delhi,India,Headphones,Electronics,2,1599,15,3198,UPI,Returned,4,SAVE10,Website,Y
+ORD1458,Ishaan Patel,ishaan.patel457@example.com,9490530625,2025-07-25,27-07-2025,Hyderabad,Telangana,India,Mouse,Accessories,5,499,15,2495,UPI,Shipped,4,,Mobile App,N
+ORD1459,Sara Singh,sara.singh458@example.com,9534268004,2025-11-26,30-11-2025,Kolkata,West Bengal,India,Keyboard,Accessories,4,1299,15,5196,UPI,Delivered,3,,Mobile App,Y
+ORD1460,  AARAV PATEL ,aarav.patel459@example.com,9634868281,2025-03-10,16-03-2025,Pune,Maharashtra,India,Laptop,Accessories,1,₹499,15,499,Net Banking,Cancelled,2,FESTIVE,Marketplace,Y
+ORD1461,Sara Das,,9316822569,2025-02-09,12-02-2025,Kolkata,West Bengal,India,Smartwatch,Wearables,5,1599,10,7995,Net Banking,Cancelled,5,SAVE10,Website,N
+ORD1462,Kabir Das,kabir.das461@example.com,9593552134,2025-07-16,17-07-2025,Bengaluru,Karnataka,India,Laptop,Accessories,4,1299,10,5196,Credit Card,Returned,4,WELCOME,Mobile App,N
+ORD1463,Sara Rao,sara.rao462@example.com,,2025-02-26,03-03-2025,Hyderabad,Telangana,India,Smartwatch,Wearables,three,8999,10%,N/A,Net Banking,Delivered,4,   ,Mobile App,N
+ORD1464,Rohan Gupta,rohan.gupta463@example.com,9165953495,2025-12-13,14-12-2025,Chennai,Tamil Nadu,India,Laptop,Accessories,3,1599,10,4797,Debit Card,Pending,1,FESTIVE,Mobile App,Y
+ORD1465,Ananya Sharma,ananya.sharma464@example.com,+9810001048,2025-06-26,28-06-2025,Hyderabad,Telangana,India,Monitor,Accessories,3,24999,10,74997,Net Banking,Delivered,five,FESTIVE,Website,N
+ORD1466,Aarav Das,aarav.das465@example.com,9806272779,31/13/2025,18-01-2025,Mumbai,Maharashtra,India,Tablet,Wearables,5,1299,10,6495,UPI,Returned,5,SAVE10,Mobile App,N
+ORD1467,Diya Das,diya.das466@example.com,9207435042,2025-07-19,25-07-2025,Chennai,Tamil Nadu,India,Monitor,Computers,3,45999,15,137997,Net Banking,Cancelled,2,FESTIVE,Mobile App,N
+ORD1468,Arjun Iyer,arjun.iyer467@example.com,9408545686,2025-09-12,15-09-2025,Mumbai,Maharashtra,India,Laptop,Computers,1,1599,15,1599,Credit Card,Pending,1,SAVE10,Marketplace,N
+ORD1469,Arjun Das,arjun.das468@example.com,9558601461,2025-02-04,06-02-2025,DELHI ,Delhi,India,Mouse,,5,1599,10,7995,Net Banking, CANCELLED,4,FESTIVE,Website,N
+ORD1470,Sara Rao,sara.rao469@example.com,9293918682,2025-05-09,10-05-2025,Hyderabad,Telangana,India,Headphones,Wearables,5,45999,5,229995,Cash,Cancelled,5,,Marketplace,Y
+ORD1471,Ishaan Iyer,ishaan.iyer470@example.com,9261568779,2025-04-13,19-04-2025,Chennai,Tamil Nadu,India,Keyboard,Wearables,3,24999,15,74997,Debit Card,Delivered,2,,Mobile App,N
+ORD1472,Nisha Iyer,nisha.iyer471@example.com,9535795238,2025-03-24,26-03-2025,Pune,Maharashtra,India,Mobile Phone,Accessories,3,8999,5,26997,UPI,Shipped,3,,Mobile App,N
+ORD1473,Ishaan Khan,ishaan.khan472@example.com,9246491273,2025-11-28,29-11-2025,Hyderabad,Telangana,India,Keyboard,Computers,1,799,5,799,UPI,Returned,1,SAVE10,Website,N
+ORD1474,Ananya Patel,ananya.patel473@example.com,9526162812,2025-06-02,09-06-2025,Chennai,Tamil Nadu,India,Headphones,Accessories,three,24999,0,24999,Net Banking,Pending,1,FESTIVE,Mobile App,Y
+ORD1475,Ananya Gupta,ananya.gupta474@example.com,9993712000,2025-11-04,09-11-2025,Mumbai,Maharashtra,India,Tablet,Accessories,1,1599,15,1599,Credit Card,Shipped,1,WELCOME,Website,N
+ORD1476,Nisha Sharma,nisha.sharma475@example.com,9626518516,29-07-2025,03-08-2025,Hyderabad,Telangana,India,Mouse,Electronics,3,1599,10,4797,net banking,Returned,4,WELCOME,Mobile App,Y
+ORD1477,  ROHAN SHARMA ,rohan.sharma476@example.com,9792990377,2025-09-01,06-09-2025,Delhi,Delhi,India,Laptop,Electronics,3,1599,5,4797,Debit Card,Pending,4,   ,Marketplace,N
+ORD1478,Meera Das,meera.das477@example.com,9517117581,2025-12-17,18-12-2025,Kolkata,West Bengal,India,Tablet,Computers,1,45999,10,45999,UPI,Shipped,3,WELCOME,Website,N
+ORD1479,Aarav Khan,aarav.khan478@example.com,9186000877,2025-06-12,19-06-2025,Pune,Maharashtra,India,Smartwatch,Wearables,4,1599,15,6396,Debit Card,Returned,1,WELCOME,Marketplace,N
+ORD1480,Nisha Rao,nisha.rao479@example.com,9892191168,2025-02-03,06-02-2025,Chennai,Tamil Nadu,India,Smartwatch,Electronics,3,24999,0,74997,Credit Card,Returned,2,SAVE10,Mobile App,Y
+ORD1481,Diya Patel,,9269460558,2025-06-06,08-06-2025,Pune,Maharashtra,India,Headphones,Wearables,3,45999,10,137997,Cash,Returned,five,FESTIVE,Website,N
+ORD1482,Kabir Gupta,kabir.gupta481@example.com,9295302103,2025-05-25,not available,KOLKATA ,West Bengal,India,Tablet,Accessories,2,499,0,998,UPI,Pending,5,WELCOME,Website,N
+ORD1483,Kabir Singh,kabir.singh482@example.com,9560531480,2025-05-15,20-05-2025,Mumbai,Maharashtra,India,Keyboard,Accessories,2,499,0,998,Debit Card,Shipped,5,SAVE10,Website,N
+ORD1484,Meera Iyer,meera.iyer483 @example.com,9304595238,2025-08-21,28-08-2025,Kolkata,West Bengal,India,Keyboard,Computers,4,499,15,N/A,Cash,Shipped,4,WELCOME,Marketplace,Y
+ORD1485,Ishaan Nair,ishaan.nair484@example.com,,2025-05-25,27-05-2025,Kolkata,West Bengal,India,Laptop,Computers,three,24999,10,49998,Credit Card,Pending,4,WELCOME,Mobile App,N
+ORD1486,Ananya Nair,ananya.nair485@example.com,9837502201,2025-01-06,08-01-2025,Bengaluru,Karnataka,India,Tablet,Wearables,4,799,10,3196,UPI,Delivered,5,SAVE10,Website,N
+ORD1487,Nisha Sharma,nisha.sharma486@example.com,9105756315,2025-08-30,02-09-2025,Mumbai,Maharashtra,India,Tablet,Computers,3,₹45999,15,137997,Debit Card, SHIPPED,5,SAVE10,Marketplace,Y
+ORD1488,Ananya Das,ananya.das487@example.com,9241647522,2025-03-28,29-03-2025,Delhi,Delhi,India,Mouse,Wearables,5,24999,5,124995,Debit Card,Delivered,3,SAVE10,Website,N
+ORD1489,Rohan Khan,rohan.khan488@example.com,9758130257,2025-05-24,31-05-2025,Kolkata,West Bengal,India,Keyboard,Computers,3,24999,15,74997,Credit Card,Cancelled,4,WELCOME,Marketplace,N
+ORD1490,Meera Reddy,meera.reddy489@example.com,9138506797,2025-04-07,11-04-2025,Bengaluru,Karnataka,India,Keyboard,Accessories,2,499,15,998,Cash,Delivered,4,SAVE10,Mobile App,N
+ORD1491,Sara Patel,sara.patel490@example.com,9872840670,2025-10-15,22-10-2025,Pune,Maharashtra,India,Headphones,Electronics,4,24999,10,99996,UPI,Shipped,3,   ,Website,N
+ORD1492,Nisha Sharma,nisha.sharma491@example.com,9664804742,2025-12-06,13-12-2025,Chennai,Tamil Nadu,India,Headphones,Wearables,5,799,0,3995,Credit Card,Returned,1,FESTIVE,Website,N
+ORD1493,Ananya Singh,ananya.singh492@example.com,9213891709,2025-12-15,22-12-2025,Pune,,India,Mouse,Accessories,1,24999,0,24999,UPI,Returned,4,,Marketplace,N
+ORD1494,  AARAV SINGH ,aarav.singh493@example.com,+9586514567,2025-12-03,06-12-2025,Chennai,Tamil Nadu,India,Headphones,Accessories,1,1299,0,1299,Debit Card,Cancelled,1,SAVE10,Marketplace,N
+ORD1495,Meera Nair,meera.nair494@example.com,9195765217,24-07-2025,25-07-2025,BENGALURU ,Karnataka,India,Monitor,,3,799,15,2397,Cash,Cancelled,2,SAVE10,Mobile App,N
+ORD1496,Nisha Reddy,nisha.reddy495@example.com,9485520835,2025-08-10,16-08-2025,Kolkata,West Bengal,India,Mobile Phone,Computers,three,8999,10%,26997,Cash,Returned,4,,Mobile App,N
+ORD1497,Ishaan Nair,ishaan.nair496@example.com,9777194209,31/13/2025,09-08-2025,Bengaluru,Karnataka,India,Mobile Phone,Electronics,3,45999,10,137997,Cash,Shipped,five,,Marketplace,Y
+ORD1498,Sara Khan,sara.khan497@example.com,9259565048,2025-08-28,30-08-2025,Delhi,Delhi,India,Keyboard,Accessories,4,499,15,1996,Debit Card,Pending,1,SAVE10,Website,Y
+ORD1499,Sara Singh,sara.singh498@example.com,9972763942,2025-08-06,09-08-2025,Chennai,Tamil Nadu,India,Mouse,Computers,4,499,0,1996,Net Banking,Delivered,1,,Website,Y
+ORD1500,Kabir Khan,kabir.khan499@example.com,9437097333,2025-07-21,26-07-2025,Kolkata,West Bengal,India,Smartwatch,Wearables,1,499,10,499,Debit Card,Shipped,2,WELCOME,Website,N
